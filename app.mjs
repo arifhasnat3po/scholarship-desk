@@ -162,6 +162,9 @@ function updateDialogSave() {
   const indicator=$('save-indicator');if(indicator)indicator.textContent=storageAvailable?'Saved in this browser.':'Storage unavailable — export a backup.';
 }
 function bind() {
+  window.addEventListener('scholarship:before-update', event => {
+    if (!storageAvailable && !window.confirm('Your progress cannot be saved in this browser. Cancel and use Back up progress before updating. Reload anyway?')) event.preventDefault();
+  });
   document.addEventListener('click',event=>{
     const button=event.target.closest('[data-detail],[data-save],[data-view],[data-bucket]');if(!button)return;
     if(button.dataset.detail){event.preventDefault();showDetails(button.dataset.detail);}

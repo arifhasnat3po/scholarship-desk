@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Scholarship Desk maskable icon</title>
+  <rect width="64" height="64" fill="#173f35"/>
+  <g transform="translate(3.2 9.2) scale(.8)">
+
+  <path d="M17 14h24a6 6 0 0 1 6 6v29H23a6 6 0 0 1-6-6V14Z" fill="#f5f3e9"/>
+  <path d="M17 43a6 6 0 0 1 6-6h24v12H23a6 6 0 0 1-6-6Z" fill="#c9dacf"/>
+  <path d="M25 22h14M25 28h10" fill="none" stroke="#173f35" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="47" cy="16" r="8" fill="#e1b870"/>
+  <path d="m43.5 16 2.2 2.2 4-4.4" fill="none" stroke="#173f35" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

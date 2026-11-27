@@ -6,6 +6,18 @@ A simple personal scholarship shortlist, deadline calendar and application track
 
 The research snapshot was refreshed on **27 November 2026**, with **28 routes** in the supplied dataset. Individual sources have their own check dates, including older visa evidence. The app updates date labels as time passes; it does not automatically research new calls or policies. The public site deploys from this repository's `main` branch and root directory.
 
+## Install on Android
+
+1. Open [Scholarship Desk](https://arifhasnat3po.github.io/scholarship-desk/) in **Chrome** on your phone.
+2. Tap **Install app** and confirm. If installation help appears instead, use Chrome’s **⋮ → Add to Home screen → Install** (the wording can also be **Install app**).
+3. Launch **Scholarships** from your home screen. It opens in its own app window.
+
+Wait for **Available offline on this device** before disconnecting. The shortlist, research details, search, deadlines and local planner work offline. Official sources and application portals need internet. Offline access uses the last downloaded release, including its displayed research dates; it is not a live scholarship feed. The browser can remove cached files if device storage is low, so reconnect if needed.
+
+When an update is ready, tap **Update app**. The app never reloads an open planner automatically. Your local progress stays in place through normal updates; use **Back up progress** before clearing site data or changing devices. This is an installable web app, with no APK download or Play Store account required.
+
+Implementation follows the [MDN installability guide](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable) and [Chrome installation-prompt guidance](https://web.dev/learn/pwa/installation-prompt). Installation options depend on your browser and device.
+
 ## Preview locally
 
 Install Node.js 20 or newer, then open a terminal inside this folder:
@@ -14,7 +26,7 @@ Install Node.js 20 or newer, then open a terminal inside this folder:
 node serve.mjs
 ```
 
-Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). To test a GitHub project-style address, open [http://127.0.0.1:4173/scholarship-desk/](http://127.0.0.1:4173/scholarship-desk/). Both addresses serve the same app files. The preview server listens only on your computer's loopback address and disables caching. Press **Ctrl+C** to stop it. If the port is occupied, use `node serve.mjs 4174`.
+Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). To test a GitHub project-style address, open [http://127.0.0.1:4173/scholarship-desk/](http://127.0.0.1:4173/scholarship-desk/). Both addresses serve the same app files. The preview server listens only on your computer's loopback address and disables HTTP caching. The app's offline cache still applies: prepare a new offline release after edits and accept **Update app**, or use a fresh browser profile. Press **Ctrl+C** to stop it. If the port is occupied, use `node serve.mjs 4174`.
 
 Use this preview instead of double-clicking `index.html`: browsers restrict loading module and JSON files through `file://`.
 
@@ -58,10 +70,13 @@ When updating a route:
 - Preserve unknowns and conditional evidence. Revise readiness and priority if English, funding, programme eligibility or visa conditions change.
 - Keep amounts with their currency, payment period and applicable year. Retain relevant source links and unresolved conditions.
 
-Run the checks from this folder:
+After changing any app asset or research data, refresh the offline release fingerprint and run the checks from this folder (no packages need installing):
 
 ```sh
+node scripts/refresh-offline.mjs
 node --test tests/*.test.mjs
 ```
 
-Then preview both local URLs, open the changed routes, check the deadlines, and try the filters on a narrow screen. Commit/upload the changed JSON to `main`; GitHub Pages will redeploy. Refresh the browser after deployment to load the updated snapshot.
+Then preview both local URLs, open the changed routes, check the deadlines, and try the filters on a narrow screen. Commit/upload all changed files **including `sw.js`** to `main`; GitHub Pages will redeploy. Existing installations check for updates when reopened or brought to the foreground. Tap **Update app** to load the new snapshot. The fingerprint test catches data or asset edits that have not been included in an offline release.
+
+The service worker caches one complete release before activation. A failed download leaves the previous version available. Caches are scoped to this app’s directory, and external sites and application submissions are never cached by this app.

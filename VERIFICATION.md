@@ -1,4 +1,4 @@
-# Verification — 27 November 2026
+# Verification — 28 November 2026
 
 This release contains 28 researched routes: 6 prepare-first priorities, 13 conditional shortlist options, 2 calls to monitor and 7 held options. Each record has official sources with individual check dates. Research is a dated snapshot; the app does not fetch scholarship updates automatically.
 
@@ -11,6 +11,17 @@ This release contains 28 researched routes: 6 prepare-first priorities, 13 condi
 - Status, checklist and notes survived reload. Notes containing HTML stayed plain text.
 - JSON backup export and restore, calendar download and cross-tab progress synchronization passed.
 - A second review checked Asia data and identified a Dalian English-guide link, which was corrected to the current English-taught master's guide.
+
+## Android web app update — 28 November 2026
+
+- All **19 Node tests** passed, including the release fingerprint, project-relative Android manifest, real icon dimensions, full offline shell/data and service-worker scope isolation.
+- Regular Chrome reported **zero installability errors** and no manifest errors. Pixel 7 emulation (412 × 839 CSS pixels) passed without horizontal overflow or JavaScript page errors; the existing desktop and 390-pixel regression checks also passed.
+- With network requests blocked, reload and home-screen-style query/hash navigation loaded all 28 records. Search, details, notes, status, checklists and backup download worked offline.
+- The deferred install action, fallback installation guide, focus return and installed-state button behavior were checked. Native installation on a physical Android phone was not performed.
+- An independent Chrome lifecycle check confirmed first installation does not reload the page, updates wait for the user, progress survives accepted updates, other open tabs keep their work, and unrelated caches are preserved.
+- A deliberately failed update download retained the previous complete release offline. When browser storage was blocked, cancelling the update warning preserved session-only notes for backup.
+
+The research snapshot remains **27 November 2026**. This release adds Android installation and offline access; it does not change the research or its priorities.
 
 ## Practical limits
 

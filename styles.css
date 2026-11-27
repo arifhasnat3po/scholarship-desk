@@ -319,9 +319,30 @@ input[type="checkbox"] { flex: 0 0 auto; width: 16px; height: 16px; margin: 3px 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+.app-availability { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin: -10px 0 22px; color: var(--muted); font-size: 11px; }
+.app-availability p { margin: 0; }
+.app-availability[data-offline="true"] { padding: 10px 13px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }
+.app-availability .text-button { min-height: 44px; flex: 0 0 auto; }
+.install-dialog { max-width: 540px; }
+.install-icon { display: block; margin-bottom: 20px; border-radius: 15px; }
+.install-dialog .detail-heading { margin-bottom: 14px; }
+.install-steps { padding-left: 22px; margin: 20px 0; font-size: 14px; }
+.install-steps li { padding-left: 5px; margin-bottom: 13px; }
+.install-dialog .helper { margin-top: 16px; line-height: 1.7; }
+@media (pointer: coarse) {
+  .header-actions .btn, .icon-button, .nav-item { min-height: 44px; }
+}
+@media (display-mode: standalone) and (max-width: 760px) {
+  body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+}
+@media (max-width: 480px) {
+  .header-actions { width: 100%; }
+  #install-app { flex: 1 0 100%; }
+  .app-availability { margin-top: -8px; font-size: 10px; }
+}
 @media print {
   body { background: white; }
-  .sidebar, .header-actions, .toolbar, .bucket-tabs, .toast, .card-actions, .dialog-toolbar { display: none !important; }
+  .sidebar, .header-actions, .toolbar, .bucket-tabs, .toast, .card-actions, .dialog-toolbar, .app-availability { display: none !important; }
   .main-content { margin: 0; padding: 0; max-width: none; }
   .scholarship-card, .detail-section, .deadline-row { box-shadow: none; break-inside: avoid; }
   .details-dialog[open] { position: static; width: 100%; max-height: none; overflow: visible; box-shadow: none; border: 0; }
