@@ -1,8 +1,10 @@
 # Scholarship Desk
 
+[Open the live app](https://arifhasnat3po.github.io/scholarship-desk/) · [Source repository](https://github.com/arifhasnat3po/scholarship-desk)
+
 A simple personal scholarship shortlist, deadline calendar and application tracker. It is a static website: no build, npm install, account, API key or server is needed on GitHub Pages.
 
-The research snapshot was refreshed on **27 November 2026**, with **28 routes** in the supplied dataset. Individual sources have their own check dates, including older visa evidence. The app updates date labels as time passes; it does not automatically research new calls or policies.
+The research snapshot was refreshed on **27 November 2026**, with **28 routes** in the supplied dataset. Individual sources have their own check dates, including older visa evidence. The app updates date labels as time passes; it does not automatically research new calls or policies. The public site deploys from this repository's `main` branch and root directory.
 
 ## Preview locally
 

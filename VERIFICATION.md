@@ -16,4 +16,4 @@ This release contains 28 researched routes: 6 prepare-first priorities, 13 condi
 
 The app cannot guarantee eligibility, funding, appointments or visa approval. Conditional and historical terms remain labelled. Application effort describes work, not selection probability. An exact cutoff is displayed only where verified; otherwise apply early and follow the official portal.
 
-Progress is stored locally in your browser. Use a private JSON backup when moving from the preview to GitHub Pages or between devices. Hosting is ready, but this folder has not been published to GitHub.
+Progress is stored locally in your browser. Use a private JSON backup when moving from the preview to GitHub Pages or between devices. The source is published at https://github.com/arifhasnat3po/scholarship-desk, with public GitHub Pages configured for the `main` branch root directory.
