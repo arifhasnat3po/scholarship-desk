@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+scholarship-progress-*.json
+qa-progress.json
+*.ics
+.DS_Store
+Thumbs.db

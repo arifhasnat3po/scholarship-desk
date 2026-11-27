@@ -1,0 +1,3968 @@
+{
+  "title": "Scholarship Desk",
+  "schemaVersion": 1,
+  "researchDate": "2026-11-27",
+  "timezone": "Asia/Dhaka",
+  "profile": {
+    "summary": "Bangladesh · BSc in Computer & Communication Engineering, IIUC · GPA 3.793/4.00",
+    "english": "IELTS 6.5 (L7 / R6 / W6.5 / S6.5), taken 7 November 2024; official IIUC MOI available.",
+    "research": "Three conference papers; research in machine learning, malware detection, IoT and digital twins.",
+    "assumptions": [
+      "2027 onward considered, including the verified UNSW 2028 round.",
+      "MOI means Medium of Instruction: a university letter confirming the language of the degree. Its exact wording has not been inspected.",
+      "The IELTS is outside the ordinary two-year period. Only explicit older-test policies or acceptable MOI routes may avoid a retake.",
+      "GRE/GMAT status is unconfirmed. Work-hour, class-rank, degree-recognition and supervisor conditions remain subject to individual assessment.",
+      "Age was checked against published scheme limits; date of birth is not stored in this app."
+    ]
+  },
+  "method": "Priority combines subject and research fit, a usable English route, full tuition plus living support, application requirements and actual student visa access from Bangladesh. P1 = prepare first; P2 = resolve conditions; P3 = monitor next call; Hold = current barrier. Rank is editorial, not an acceptance probability. Embassy presence alone does not prove local student-visa submission.",
+  "effortNote": "Lower / Moderate / Higher describes paperwork, tests, supervisor contact and separate application stages. It does not measure admission or scholarship chances.",
+  "researchNote": "Official pages were refreshed on 27 November 2026. Retained facts keep their earlier source dates; inaccessible documents and unresolved conditions are disclosed. This is a dated snapshot, not an automatically updated feed.",
+  "updates": [
+    "EMLDS now open until 29 January 2027; first-host visa route remains conditional.",
+    "DEAI deadline corrected to 11 January 2027 at 11:00 UTC (17:00 Bangladesh).",
+    "CAS-ANSO 2027 adds UCAS as a conditional candidate; apply to UCAS OR USTC, not both.",
+    "HIT fee verified at CNY 600; Alberta has a limited fee-waiver process.",
+    "SI 2027 documents published; 3,000 eligible work hours and course selection still require checking."
+  ],
+  "records": [
+    {
+      "id": "tianjin",
+      "name": "Tianjin Chinese Government Scholarship",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "Tianjin University, School of Cybersecurity",
+      "priority": 1,
+      "rank": 1,
+      "readiness": "ready",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Clear MOI policy, a verified English cybersecurity route and local Dhaka visa submission.",
+      "field": "English Electronic Information, School of Cybersecurity; three years",
+      "fit": "Direct cybersecurity match for insider-malware and anomaly-detection research.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027; three years",
+      "nextAction": "Select the School of Cybersecurity English route. Prepare proposal and two academic references.",
+      "funding": {
+        "tuition": "Full tuition",
+        "amount": 3000,
+        "currency": "CNY",
+        "period": "Monthly",
+        "other": "Tuition waiver, campus accommodation and medical insurance.",
+        "historical": false
+      },
+      "fee": {
+        "amount": 500,
+        "currency": "CNY",
+        "kind": "paid",
+        "note": "CNY 500 confirmed again in the 2027 programme catalogue."
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "may provide a certificate of English instruction instead of IELTS or TOEFL certificate.",
+        "assessment": "Highest qualification taught in English can use an English-instruction certificate instead of IELTS/TOEFL."
+      },
+      "requirements": {
+        "academic": "Non-Chinese; bachelor; under 35. Profile meets stated age requirement. GRE not listed.",
+        "documents": "Research proposal at least 1,000 words and two professor references. Supervisor letter optional."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-01-15",
+          "title": "Tianjin CSC application deadline",
+          "time": null,
+          "basis": "Official 2027 Type B call",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Current 2027 Type B deadline confirmed.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Clear MOI alternative",
+          "Two application systems and research plan; supervisor letter generally optional"
+        ]
+      },
+      "steps": [
+        {
+          "id": "ba02574879ef",
+          "label": "Select Electronic Information in the School of Cybersecurity and English teaching language."
+        },
+        {
+          "id": "e1e42f26cc45",
+          "label": "Prepare IIUC MOI, degree/transcripts, research plan and two academic references."
+        },
+        {
+          "id": "9befaaf4ff7c",
+          "label": "Complete CSC Type B with agency 10056 and download the application form."
+        },
+        {
+          "id": "c0db2dd56266",
+          "label": "Submit the form and documents at https://tju.at0086.cn/student and complete the CNY500 application-fee step."
+        },
+        {
+          "id": "7e5e96cb848c",
+          "label": "Monitor academic review and requests for supplementary documents."
+        }
+      ],
+      "warnings": [
+        "Main-campus Computer Science is Chinese-taught. Select the verified English Electronic Information cybersecurity programme.",
+        "Main-campus Computer Science and Technology is Chinese-taught; use the verified English cybersecurity route.",
+        "No exact closing hour is published."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://sie.tju.edu.cn/en/jxj/zgzfjxj/202610/t20261020_324758.html",
+        "english": "https://sie.tju.edu.cn/en/jxj/zgzfjxj/202610/t20261020_324758.html",
+        "funding": "https://sie.tju.edu.cn/en/jxj/zgzfjxj/202610/t20261020_324758.html"
+      },
+      "sources": [
+        {
+          "label": "Tianjin 2027 CSC call",
+          "url": "https://sie.tju.edu.cn/en/jxj/zgzfjxj/202610/t20261020_324758.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 catalogue: English cybersecurity route and RMB 500 fee; re-parsed",
+          "url": "https://sie.tju.edu.cn/en/jxj/zgzfjxj/202610/W020261020604388115188.xls",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "hust",
+      "name": "HUST Chinese Government Scholarship",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "Huazhong University of Science and Technology",
+      "priority": 1,
+      "rank": 2,
+      "readiness": "ready",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Strong computing fit, published MOI exemption and local visa service; prepare the longer document set.",
+      "field": "English Computer Science and Technology; related ICT/AI programmes",
+      "fit": "Computer science and AI research match malware detection, networking and IoT.",
+      "tags": [
+        "Cybersecurity",
+        "AI / ML"
+      ],
+      "intake": "2027",
+      "nextAction": "Choose the English programme and check its supervisor-letter condition; prepare proposal, video and writing sample.",
+      "funding": {
+        "tuition": "Full tuition",
+        "amount": null,
+        "currency": "CNY",
+        "period": "Monthly; current amount not verified",
+        "other": "Accommodation and medical insurance",
+        "historical": false
+      },
+      "fee": {
+        "amount": 800,
+        "currency": "CNY",
+        "kind": "paid",
+        "note": "Current CSC guide: CNY 800, non-refundable."
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "Applicants whose previous education was conducted in Chinese/English are exempt from submitting language certificate.",
+        "assessment": "Previous English-medium education remains an explicit exemption; IIUC MOI is the appropriate evidence route."
+      },
+      "requirements": {
+        "academic": "Non-Chinese; bachelor; under 35; GPA at least 3.0/4.0. Profile meets stated age/GPA. GRE not listed.",
+        "documents": "Proposal over 1,000 words, two professor/associate-professor references, CV, writing sample and video. Supervisor generally optional unless school requires."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-02-25",
+          "title": "HUST CSC application and fee deadline",
+          "time": null,
+          "basis": "Official 2027 CSC guide",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Open 1 November 2026–25 February 2027; current 2027 call rechecked.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Research proposal, writing sample and introduction video",
+          "Staged university review and CSC nomination"
+        ]
+      },
+      "steps": [
+        {
+          "id": "33d2c49f5b6c",
+          "label": "Check the selected English programme's requirements and prepare degree, transcripts and IIUC MOI."
+        },
+        {
+          "id": "c641d4ec0e88",
+          "label": "Prepare a proposal exceeding 1,000 words, two academic references, CV, writing sample and a video of at most 60 seconds."
+        },
+        {
+          "id": "4b1d0bc78383",
+          "label": "Submit academic documents at https://admission.hust.edu.cn/."
+        },
+        {
+          "id": "8c34b4463f67",
+          "label": "Follow the online-language-review and CNY 800 payment instructions before the deadline."
+        },
+        {
+          "id": "1279025a3ff9",
+          "label": "If nominated, follow HUST's CSC instructions and upload the remaining medical, passport and police documents."
+        }
+      ],
+      "warnings": [
+        "Stipend amount remains unpublished in this call. Individual schools can require supervisor acceptance.",
+        "No exact closing hour is published.",
+        "English catalogue timed out during refresh; the earlier verified 2027 programme evidence is retained."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+        "english": "https://iso.hust.edu.cn/info/1194/5146.htm",
+        "funding": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+      },
+      "sources": [
+        {
+          "label": "HUST 2027 CSC call",
+          "url": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English requirements",
+          "url": "https://iso.hust.edu.cn/info/1194/5146.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "2027 English programme catalogue; checked in earlier research",
+          "url": "https://iso.hust.edu.cn/2027EnglishPrograms.pdf",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "hit",
+      "name": "HIT Chinese Government Scholarship",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "Harbin Institute of Technology",
+      "priority": 1,
+      "rank": 3,
+      "readiness": "ready",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "English computing programmes and explicit MOI acceptance; clarify the simultaneous-scholarship restriction first.",
+      "field": "English Computer Science and Technology / Software Engineering, both 2.5 years",
+      "fit": "Strong computing and engineering fit for ML security and cyber-physical systems.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027; 2.5-year programmes",
+      "nextAction": "Prepare 1,500-word proposal. Clarify simultaneous-scholarship application restriction before submitting.",
+      "funding": {
+        "tuition": "Full tuition",
+        "amount": 3000,
+        "currency": "CNY",
+        "period": "Monthly, after arrival",
+        "other": "Campus dormitory and medical insurance; CSC page states CNY 800/year insurance.",
+        "historical": false
+      },
+      "fee": {
+        "amount": 600,
+        "currency": "CNY",
+        "kind": "paid",
+        "note": "current 2027 master's fee table lists CNY 600 scholarship application fee."
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "Applicants with an English-medium instruction background may provide an official medium-of-instruction certificate issued by their previous university.",
+        "assessment": "Official university MOI remains accepted. IELTS alternative: overall 6.0 and each band 5.5."
+      },
+      "requirements": {
+        "academic": "Non-Chinese; bachelor; under 35. Profile meets age limit. GRE not listed.",
+        "documents": "Proposal at least 1,500 words, two senior academic references, MOI, medical and police documents under six months old. Supervisor letter optional."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-02-20",
+          "title": "HIT CSC application deadline",
+          "time": null,
+          "basis": "Official 2027 CSC call",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Open 1 November 2026–20 February 2027; current call confirmed.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Long study plan and two application systems",
+          "Scholarship-combination restriction needs clarification"
+        ]
+      },
+      "steps": [
+        {
+          "id": "b52c2ce64a30",
+          "label": "Confirm the scholarship-combination restriction and select an English computing programme."
+        },
+        {
+          "id": "f0f0ff4cba24",
+          "label": "Prepare IIUC MOI, degree/transcripts, 1,500-word study plan and two professor/associate-professor references."
+        },
+        {
+          "id": "6c57b2633c54",
+          "label": "Complete CSC Type B using agency 10213 and download the form."
+        },
+        {
+          "id": "d72b1f34e8a8",
+          "label": "Upload it and other documents at https://apply.hit.edu.cn/ and pay the CNY600 scholarship fee."
+        },
+        {
+          "id": "c8c213b93e8d",
+          "label": "Monitor interview requests; medical and police records must be within six months."
+        }
+      ],
+      "warnings": [
+        "Simultaneous scholarship applications are prohibited in the guide; clarify its scope before committing to a portfolio.",
+        "The general fee page lists CNY 1000 insurance while the CSC page states CNY 800 covered; confirm any resulting charge in the offer.",
+        "No exact closing hour is published."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://studyathit.hit.edu.cn/18340/list.htm",
+        "english": "https://studyathit.hit.edu.cn/18340/list.htm",
+        "funding": "https://studyathit.hit.edu.cn/18340/list.htm"
+      },
+      "sources": [
+        {
+          "label": "HIT 2027 CSC call",
+          "url": "https://studyathit.hit.edu.cn/18340/list.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://apply.hit.edu.cn/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "HIT 2027 master's fee table",
+          "url": "https://studyathit.hit.edu.cn/18359/list.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 computing programme catalogue; re-parsed",
+          "url": "https://studyathit.hit.edu.cn/_upload/article/files/e7/43/db6f6883452c941559581651c2a3/b84926c4-f2a2-45b5-ac0f-8e553ad37188.xlsx",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "deai",
+      "name": "DEAI Erasmus Mundus",
+      "country": "Belgium",
+      "countryDetail": "European consortium",
+      "university": "DEAI university consortium",
+      "priority": 1,
+      "rank": 4,
+      "readiness": "ready",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Relevant AI/data curriculum, no application fee and an MOI route; Belgian D visas can be submitted in Dhaka.",
+      "field": "Data engineering and artificial intelligence",
+      "fit": "Strong AI/data fit. Publications support the research narrative. No application fee.",
+      "tags": [
+        "AI / ML",
+        "Data science"
+      ],
+      "intake": "2027–2029",
+      "nextAction": "Prepare MOI, transcript-based computing prerequisites, cover letter and referees; submit before 11:00 UTC.",
+      "funding": {
+        "tuition": "Full participation and tuition coverage",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "Monthly, up to 24 months",
+        "other": "Insurance included",
+        "historical": false
+      },
+      "fee": {
+        "amount": 0,
+        "currency": "EUR",
+        "kind": "free",
+        "note": "No fee"
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "proof that they have followed at least one of the previous level(s) of studies in English.",
+        "assessment": "September 2026 application manual accepts evidence of a previous study level completed in English. Use full-degree IIUC MOI rather than expired IELTS."
+      },
+      "requirements": {
+        "academic": "Accredited bachelor's equivalent to 180 ECTS; university must be in WHED or an accepted ranking. Computer science prerequisites and institution recognition remain subject to assessment.",
+        "documents": "Degree/transcript, MOI, CV, motivation and references. Document databases/SQL, algorithms and probability."
+      },
+      "visa": {
+        "label": "Belgium: local · Dhaka VAC accepts D visas",
+        "kind": "Local",
+        "source": "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-bangladesh",
+        "note": "DEAI first semester is at ULB in Brussels, followed by Spain. The Belgian processing embassy is New Delhi, but a Dhaka VAC has operated since 16 Nov 2025 and accepts long-stay D visas with personal appearance/biometrics. Do not infer an India trip from the processing embassy’s location."
+      },
+      "events": [
+        {
+          "date": "2027-01-11",
+          "title": "Scholarship application closes",
+          "time": "11:00 UTC / 17:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-01-11T11:00:00Z"
+        },
+        {
+          "date": "2027-01-18",
+          "title": "Reference letters due",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "documents",
+          "at": null
+        }
+      ],
+      "timing": "Current official admission page now states 11:00 UTC (17:00 Bangladesh), superseding the previous snapshot's 12:00 GMT. References due 18 January.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Separate referee deadline",
+          "Transcript prerequisite mapping and tailored cover letter"
+        ]
+      },
+      "steps": [
+        {
+          "id": "982c2d62a2a5",
+          "label": "Check degree recognition and computing prerequisites."
+        },
+        {
+          "id": "ae26d2007614",
+          "label": "Register on the DEAI application portal; upload academic records, MOI, CV and tailored cover letter."
+        },
+        {
+          "id": "c631c70623c6",
+          "label": "Request referee submissions; submit the scholarship application, then verify references arrive by 18 January."
+        }
+      ],
+      "warnings": [
+        "Current webpage corrects the stored closing time by one hour. Scholarship remains competitive. Belgium first semester has local Dhaka D-visa submission; processing in New Delhi does not itself require travel there.",
+        "Local visa pathway retained from prior verified research; root separately rechecked visa sources on 27 November.",
+        "Funding amounts and fee are retained from the existing record, not independently re-audited in this refresh."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://deai.ulb.be/home/students/admission/",
+        "english": "https://deai.ulb.be/files/application_manual_deai.pdf",
+        "funding": "https://deai.ulb.be/home/students/tuition-fees-scholarships/"
+      },
+      "sources": [
+        {
+          "label": "2027 admission and corrected deadline",
+          "url": "https://deai.ulb.be/home/students/admission/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "September 2026 application manual / English alternative",
+          "url": "https://deai.ulb.be/files/application_manual_deai.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Funding / scholarship",
+          "url": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://deai.ulb.be/home/students/hints-tips/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-bangladesh",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://visa.vfsglobal.com/one-pager/belgium/bangladesh/english/index.html",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://deai.ulb.be/home/master-programme/course-structure-mobility-scheme/",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "ipcvai",
+      "name": "IPCVAI Erasmus Mundus",
+      "country": "Hungary",
+      "countryDetail": "France / Spain / Hungary",
+      "university": "Bordeaux, Autónoma de Madrid, Pázmány Péter Catholic University",
+      "priority": 1,
+      "rank": 5,
+      "readiness": "ready",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Good vision/AI fit and MOI policy; first semester in Budapest with a local Dhaka study-visa route.",
+      "field": "Image processing, computer vision and artificial intelligence",
+      "fit": "Strong AI fit. Broader than the cybersecurity focus of the thesis.",
+      "tags": [
+        "Cybersecurity",
+        "AI / ML"
+      ],
+      "intake": "2027–2029",
+      "nextAction": "Use full-degree MOI; prepare motivation, academic evidence, application video and references.",
+      "funding": {
+        "tuition": "Full tuition and administration fees",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "Monthly, up to 24 months",
+        "other": "Scholarship participation support",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "Not verified",
+        "kind": "unknown",
+        "note": "Fee not verified"
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "If you completed your entire Bachelor’s degree in English, we accept an official document from your university",
+        "assessment": "Current application page accepts official university confirmation where the entire bachelor's degree was taught in English."
+      },
+      "requirements": {
+        "academic": "All nationalities; relevant 180-ECTS bachelor's in computing, engineering, mathematics or physics with at least a good academic average.",
+        "documents": "MOI, motivation up to 1,000 words, video and two references at the relevant stage."
+      },
+      "visa": {
+        "label": "Hungary: local · Dhaka embassy office / study VAC",
+        "kind": "Local",
+        "source": "https://visa.vfsglobal.com/one-pager/hungary/bangladesh/english/pdf/Study-checklist.pdf",
+        "note": "IPCVAI begins at Pázmány Péter Catholic University in Budapest. Hungary maintains a Dhaka office of its embassy in New Delhi, and the official site expressly covers D-visa cases. Bangladesh VFS provides a study residence-permit checklist. Follow the current official appointment instructions. Swiss Schengen representation is a separate short-stay arrangement."
+      },
+      "events": [
+        {
+          "date": "2027-02-02",
+          "title": "Application closes",
+          "time": "12:00 Europe/Paris / 17:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-02-02T11:00:00Z"
+        }
+      ],
+      "timing": "Open 1 November 2026; closes at noon Paris time, 2 February 2027.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Video and tailored application",
+          "Degree-content assessment"
+        ]
+      },
+      "steps": [
+        {
+          "id": "0f88c3472f0b",
+          "label": "Read the current application criteria and prepare a full-degree English-medium confirmation."
+        },
+        {
+          "id": "d5a7eac21de0",
+          "label": "Complete the official Bordeaux application form and its requested motivation, video and reference documents."
+        },
+        {
+          "id": "3e571919f89c",
+          "label": "Submit by noon Paris time; follow the consortium's Hungarian residence-permit guidance after an award."
+        }
+      ],
+      "warnings": [
+        "First semester is Budapest; Hungary has a local Dhaka study/D-visa route. Selection is competitive and admission assesses degree content.",
+        "Detailed video/reference limits and funding retained from the prior snapshot; current portal instructions govern.",
+        "Visa route retained from previous verification; root separately refreshed it."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://ipcv.eu/application-and-selection/application/",
+        "english": "https://ipcv.eu/how-to-apply/faq/",
+        "funding": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/"
+      },
+      "sources": [
+        {
+          "label": "Current 2027 call and MOI rule",
+          "url": "https://ipcv.eu/application-and-selection/application/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English requirements",
+          "url": "https://ipcv.eu/how-to-apply/faq/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Funding / scholarship",
+          "url": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Application entry",
+          "url": "https://ipcv.eu/application-and-selection/apply-now/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://ujdelhi.mfa.gov.hu/en/1_1-General-consular-information",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://visa.vfsglobal.com/one-pager/hungary/bangladesh/english/pdf/Study-checklist.pdf",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://ipcv.eu/masterprogram/detailed-programme/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://ipcv.eu/student-life/",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "anu",
+      "name": "ANU MPhil + RTP / URS",
+      "country": "Australia",
+      "countryDetail": "Australia",
+      "university": "Australian National University",
+      "priority": 1,
+      "rank": 6,
+      "readiness": "ready",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Research profile fits MPhil funding. Published English-degree route and online visa plus local biometrics support preparation.",
+      "field": "MPhil Computing",
+      "fit": "Research degree closely fits publications and ML-based security thesis.",
+      "tags": [
+        "Cybersecurity",
+        "Research"
+      ],
+      "intake": "2027 or following intake, subject to round",
+      "nextAction": "Identify supervisors and obtain evidence that the full degree was taught and assessed in English.",
+      "funding": {
+        "tuition": "International central stipend awards paired with tuition support",
+        "amount": 40475,
+        "currency": "AUD",
+        "period": "Annual 2027 rate",
+        "other": "MPhil support normally 1.5 years, possible six-month extension",
+        "historical": false
+      },
+      "fee": {
+        "amount": 0,
+        "currency": "AUD",
+        "kind": "free",
+        "note": "No HDR application fee"
+      },
+      "english": {
+        "route": "English-degree route",
+        "policyQuote": "Completion of a minimum 3 year Bachelor degree or a minimum 2 year Master degree taught and assessed in entirely in English",
+        "assessment": "Qualifying degree route is documented. The MOI should explicitly cover teaching and assessment."
+      },
+      "requirements": {
+        "academic": "Relevant four-year qualification/equivalence and research suitability assessed. Supervisor required. GRE not listed.",
+        "documents": "Supervisor agreement, research proposal, thesis/publications, references, transcripts and English-degree evidence."
+      },
+      "visa": {
+        "label": "Australia: local · Online + Bangladesh biometrics",
+        "kind": "Local",
+        "source": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+        "note": "Australian High Commission in Dhaka; Student 500 applications are made online through ImmiAccount, with Bangladesh VFS biometric collection if requested. No ordinary foreign submission trip is indicated. Home Affairs explicitly exempts a registered postgraduate research course from visa English-test-score evidence; confirm the MPhil CoE classification. University English admission remains separate."
+      },
+      "events": [
+        {
+          "date": "2027-04-15",
+          "title": "Scholarship round closes",
+          "basis": "Published annual schedule",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-08-31",
+          "title": "Later international scholarship round",
+          "basis": "Published annual schedule; next-year start",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Published annual international round: 15 April for commencement by 31 August; 31 August for commencement by 31 March in the following year.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Supervisor support",
+          "Proposal and referee reports"
+        ]
+      },
+      "steps": [
+        {
+          "id": "658ccf35a959",
+          "label": "Find a Computing supervisor whose work matches your security/ML research."
+        },
+        {
+          "id": "4b04d2fc43af",
+          "label": "Prepare a focused proposal, thesis/publications, records and MOI showing teaching and assessment in English."
+        },
+        {
+          "id": "41b1fa4591a8",
+          "label": "Submit the MPhil admission application and request scholarship consideration."
+        },
+        {
+          "id": "979e755ba91d",
+          "label": "Submit two to three weeks before the scholarship deadline so referees can finish their reports."
+        },
+        {
+          "id": "0f72fb440db0",
+          "label": "Check that the award includes both tuition support and the stipend before accepting."
+        }
+      ],
+      "warnings": [
+        "Four-year degree equivalence, supervisor availability and competitive scholarship selection remain unresolved. Annual schedule is not a new personalised offer.",
+        "15 April is the published annual round, not a guaranteed award or commencement date."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships",
+        "english": "https://policies.anu.edu.au/ppl/document/ANUP_000408",
+        "funding": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships"
+      },
+      "sources": [
+        {
+          "label": "Admission / call",
+          "url": "https://programsandcourses.anu.edu.au/program/8714xmphil",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "English policy, HDR clause 38",
+          "url": "https://policies.anu.edu.au/ppl/document/ANUP_000408",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Rounds and tuition pairing",
+          "url": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://policies.anu.edu.au/ppl/document/ANUP_7869072",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "2027 stipend and referee timing",
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "mbzuai",
+      "name": "MBZUAI MSc Artificial Intelligence",
+      "country": "UAE",
+      "countryDetail": "United Arab Emirates",
+      "university": "Mohamed bin Zayed University of Artificial Intelligence",
+      "priority": 2,
+      "rank": 7,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Strong AI fit and substantial funding, subject to English waiver, screening and university-sponsored entry permission.",
+      "field": "MSc Artificial Intelligence; trustworthy AI and security-related work",
+      "fit": "Excellent AI/security research fit and substantial funding.",
+      "tags": [
+        "Cybersecurity",
+        "AI / ML"
+      ],
+      "intake": "2027",
+      "nextAction": "Request formal MOI exemption assessment and prepare mandatory mathematics/programming/ML screening.",
+      "funding": {
+        "tuition": "Full tuition for eligible funded MSc students",
+        "amount": 15500,
+        "currency": "AED",
+        "period": "Monthly, international MSc rate",
+        "other": "Medical insurance, visa and annual return flight. Do not assume free housing.",
+        "historical": false
+      },
+      "fee": {
+        "amount": 200,
+        "currency": "AED",
+        "kind": "waivable",
+        "note": "AED 200 after screening; waiver at ≥75% overall screening score, or reimbursement on enrolment."
+      },
+      "english": {
+        "route": "Discretionary MOI exemption",
+        "policyQuote": "confirming that your entire program of study was taught and assessed in English.",
+        "assessment": "IELTS must be within two years. Applicants in Bangladesh may request an exemption with a signed university letter confirming the whole degree was taught and assessed in English; discretionary."
+      },
+      "requirements": {
+        "academic": "Relevant STEM bachelor and GPA at least 3.0. GRE optional. Mandatory screening exam.",
+        "documents": "Signed university letter covering teaching and assessment, two references, 500–1,000-word SOP and screening preparation."
+      },
+      "visa": {
+        "label": "UAE: sponsor-led · Embassy in Dhaka; confirm entry permit",
+        "kind": "Sponsor confirmation",
+        "source": "https://mbzuai.ac.ae/campus-community/living-in-abu-dhabi",
+        "note": "UAE Embassy is present in Dhaka, but MBZUAI’s student process is university-sponsored: entry permit before arrival, residence visa/Emirates ID after arrival where eligible. No ordinary third-country consular trip is indicated in the university process. No current Bangladesh-specific issuance assurance was verified. Confirm sponsorship and entry-permit eligibility with MBZUAI; embassy presence does not guarantee issuance."
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "title": "Application deadline",
+          "time": "17:00 GST",
+          "basis": "2027 call",
+          "kind": "application",
+          "at": "2026-12-15T13:00:00Z"
+        },
+        {
+          "date": "2027-03-31",
+          "title": "Decision notification",
+          "time": "17:00 GST",
+          "basis": "Published timetable",
+          "kind": "decision",
+          "at": null
+        }
+      ],
+      "timing": "17:00 GST. Open 12 Oct 2026.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Mandatory screening exam",
+          "Discretionary English waiver",
+          "Potential interview and entry-permit confirmation"
+        ]
+      },
+      "steps": [
+        {
+          "id": "ebe70ccce4ef",
+          "label": "Check that your MOI states the degree was taught AND assessed in English; request exemption review."
+        },
+        {
+          "id": "a299595418ed",
+          "label": "Prepare CV, degree/transcript, passport and a 500–1,000-word statement of purpose."
+        },
+        {
+          "id": "3ec1f30262f3",
+          "label": "Nominate two referees and submit the MSc AI application."
+        },
+        {
+          "id": "286fa5a1719b",
+          "label": "Complete mandatory screening after the invitation. Pay AED 200 unless a waiver applies."
+        },
+        {
+          "id": "6651be103744",
+          "label": "If offered admission, confirm the funding package and university-sponsored entry permit."
+        }
+      ],
+      "warnings": [
+        "Funding is for eligible MSc students, based on merit/research alignment. MAAI is fee-paying and excluded. Confirm Bangladesh entry-permit eligibility with the university.",
+        "Do not confuse funded MSc AI with the fee-paying Master in Applied AI."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+        "english": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+        "funding": "https://mbzuai.ac.ae/admissions-aid"
+      },
+      "sources": [
+        {
+          "label": "AI programme and English waiver",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-artificial-intelligence",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 admissions, funding and fee",
+          "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Funding / scholarship",
+          "url": "https://mbzuai.ac.ae/admissions-aid",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://mbzuai.ac.ae/campus-community/living-in-abu-dhabi",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.mofa.gov.ae/en/missions/dhaka",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "monash",
+      "name": "Monash MPhil + stipend + tuition award",
+      "country": "Australia",
+      "countryDetail": "Australia",
+      "university": "Monash University",
+      "priority": 2,
+      "rank": 8,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Good research fit and local visa access; English eligibility and a tuition-plus-stipend award must both be confirmed.",
+      "field": "MPhil in information technology / related computing research",
+      "fit": "Research output and ML-security thesis support supervisor-led applications.",
+      "tags": [
+        "Cybersecurity",
+        "Research"
+      ],
+      "intake": "2027, subject to award",
+      "nextAction": "Secure supervisor/EOI support. Confirm English evidence and both stipend and international tuition award.",
+      "funding": {
+        "tuition": "MITS full tuition award required alongside stipend",
+        "amount": 41100,
+        "currency": "AUD",
+        "period": "Annual 2027 rate",
+        "other": "Overseas Student Health Cover through tuition award",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "AUD",
+        "kind": "unknown",
+        "note": "HDR application fee not verified"
+      },
+      "english": {
+        "route": "Assessed English-study route",
+        "policyQuote": "",
+        "assessment": "Two years of full-time study taught and assessed entirely in English may qualify under specified institutional/recency conditions. An institutional letter may be considered; IIUC acceptance is not automatic. English must be settled for scholarship consideration."
+      },
+      "requirements": {
+        "academic": "Honours H2B / 65% or assessed equivalent for MPhil. Supervisor/EOI required. GRE not listed.",
+        "documents": "Research proposal, supervisor endorsement, thesis/publications, academic records, references and MOI."
+      },
+      "visa": {
+        "label": "Australia: local · Online + Bangladesh biometrics",
+        "kind": "Local",
+        "source": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+        "note": "Australian High Commission in Dhaka; Student 500 applications are made online through ImmiAccount, with Bangladesh VFS biometric collection if requested. No ordinary foreign submission trip is indicated. Home Affairs explicitly exempts a registered postgraduate research course from visa English-test-score evidence; confirm the MPhil CoE classification. University English admission remains separate."
+      },
+      "events": [
+        {
+          "date": "2027-02-28",
+          "title": "International scholarship deadline",
+          "basis": "2027 round brought forward",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-08-31",
+          "title": "Later international round",
+          "basis": "Published annual schedule",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Published international deadline brought forward to 28 Feb 2027. Another annual round is 31 Aug.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Supervisor/EOI stage",
+          "English assessment before scholarship",
+          "Two funding components required"
+        ]
+      },
+      "steps": [
+        {
+          "id": "ea308a1e1bf7",
+          "label": "Find a suitable supervisor and complete the faculty expression-of-interest process."
+        },
+        {
+          "id": "a2b3c5ed6ef3",
+          "label": "Obtain an assessment of your English-degree evidence before scholarship selection."
+        },
+        {
+          "id": "5db1ac747986",
+          "label": "Prepare research proposal, publications/thesis, records and references."
+        },
+        {
+          "id": "86dc1216b69a",
+          "label": "Apply for admission and scholarship consideration by 28 February."
+        },
+        {
+          "id": "1e2df216a446",
+          "label": "Confirm both a stipend award and international tuition scholarship in the offer."
+        }
+      ],
+      "warnings": [
+        "Scholarship cannot rely on an outstanding English condition. Confirm both funding components. HDR application fee not verified.",
+        "Visa costs and initial arrival expenses are not automatically covered."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+        "english": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission",
+        "funding": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true"
+      },
+      "sources": [
+        {
+          "label": "Scholarship conditions",
+          "url": "https://www.monash.edu/graduate-research/support-and-resources/resources/faqs/admission-scholarship",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English evidence",
+          "url": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 stipend and changed deadline",
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship?international=true",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship?domestic=true",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "sydney",
+      "name": "Sydney MPhil + RTP / USYDIS",
+      "country": "Australia",
+      "countryDetail": "Australia",
+      "university": "University of Sydney",
+      "priority": 2,
+      "rank": 9,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Relevant MPhil funding with local visa access; English assessment and supervisor support remain essential.",
+      "field": "MPhil Engineering with computing/security research",
+      "fit": "Research degree can align with cybersecurity, ML and digital twins.",
+      "tags": [
+        "Cybersecurity",
+        "Research"
+      ],
+      "intake": "July / October 2027",
+      "nextAction": "Start supervisor and faculty EOI process now. Confirm IIUC English-degree recognition.",
+      "funding": {
+        "tuition": "Full tuition paired with international stipend award",
+        "amount": 44293,
+        "currency": "AUD",
+        "period": "Annual 2027 rate",
+        "other": "RTP health cover; MPhil support subject to research-period limits",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "AUD",
+        "kind": "unknown",
+        "note": "Fee applies; amount not verified"
+      },
+      "english": {
+        "route": "Approved-provider English-degree route",
+        "policyQuote": "",
+        "assessment": "Qualifying three-year degree taught, assessed and examined in English within five years. IIUC approved-provider status not verified."
+      },
+      "requirements": {
+        "academic": "Research admission equivalence and supervisor support required. Scholarship selection may favour PhD applicants. GRE not listed.",
+        "documents": "Supervisor/EOI, formal admission application and separate scholarship application, research proposal, references, records and English evidence."
+      },
+      "visa": {
+        "label": "Australia: local · Online + Bangladesh biometrics",
+        "kind": "Local",
+        "source": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+        "note": "Australian High Commission in Dhaka; Student 500 applications are made online through ImmiAccount, with Bangladesh VFS biometric collection if requested. No ordinary foreign submission trip is indicated. Home Affairs explicitly exempts a registered postgraduate research course from visa English-test-score evidence; confirm the MPhil CoE classification. University English admission remains separate."
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "title": "Admission documents and scholarship deadline",
+          "basis": "Research periods 3/4, 2027",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-09-10",
+          "title": "Later scholarship round",
+          "basis": "Research periods 1/2, 2028",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "For research periods 3 and 4 in 2027. A later deadline is 10 Sep 2027 for early 2028.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Supervisor/faculty process",
+          "Separate scholarship form",
+          "English evidence assessment"
+        ]
+      },
+      "steps": [
+        {
+          "id": "d18ff5396a52",
+          "label": "Find a supervisor and complete the faculty EOI/invitation requirements."
+        },
+        {
+          "id": "da505365bff2",
+          "label": "Resolve whether Sydney accepts your IIUC English-degree evidence."
+        },
+        {
+          "id": "f957f48f8263",
+          "label": "Submit the research-degree application with all supporting documents."
+        },
+        {
+          "id": "5d644c8efc78",
+          "label": "Submit the separate RTP scholarship form by 18 December."
+        },
+        {
+          "id": "8e6e0ed2ffd8",
+          "label": "Check the stipend, tuition support and permitted MPhil funding duration in your offer."
+        }
+      ],
+      "warnings": [
+        "Short deadline and prior faculty process. MOI acceptance unresolved. Application fee applies; amount not verified.",
+        "PhD applicants may receive preference. English-policy assessment remains unresolved."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "english": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/academic-board/ab-standards---guidelines-/admissions-standards---english-language-proficiency-policy.pdf",
+        "funding": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+      },
+      "sources": [
+        {
+          "label": "Admission / call",
+          "url": "https://www.sydney.edu.au/courses/courses/pr/master-of-philosophy-engineering.html",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "English requirements",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/academic-board/ab-standards---guidelines-/admissions-standards---english-language-proficiency-policy.pdf",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "RTP/USYDIS funding and deadlines",
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/research/m-philosophy.html",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "eth",
+      "name": "ETH Excellence Scholarship (ESOP)",
+      "country": "Switzerland",
+      "countryDetail": "Switzerland",
+      "university": "ETH Zürich",
+      "priority": 2,
+      "rank": 10,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Strong cyber programme, but top-10% standing and the Swiss Dhaka visa English requirement remain conditions.",
+      "field": "MSc Cyber Security",
+      "fit": "Direct security fit. Deadline is urgent, but academic selectivity makes this a reach.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "Autumn 2027",
+      "nextAction": "Confirm top-10% standing, obtain central university MOI and write ESOP thesis pre-proposal.",
+      "funding": {
+        "tuition": "Full tuition waiver",
+        "amount": 13500,
+        "currency": "CHF",
+        "period": "Per semester from autumn 2027",
+        "other": "Study and living allowance",
+        "historical": false
+      },
+      "fee": {
+        "amount": 150,
+        "currency": "CHF",
+        "kind": "paid",
+        "note": "Fee: CHF 150; not waivable"
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "Applicants who completed a Bachelor’s degree programme completely taught in English.",
+        "assessment": "Full English bachelor accepted. Confirmation must come from the central university office, not an individual professor."
+      },
+      "requirements": {
+        "academic": "Top 10% bachelor performance expected. CGPA alone does not establish rank. No completed master. Programme page does not list GRE.",
+        "documents": "Registrar-issued signed/stamped MOI, academic records, two academic references, one-page SOP and independently written ESOP thesis pre-proposal."
+      },
+      "visa": {
+        "label": "Switzerland: local · Swiss Embassy Dhaka; English check",
+        "kind": "Local + condition",
+        "source": "https://www.eda.admin.ch/content/dam/countries/countries-content/bangladesh/en/visa-documents/Student-visa-requirements_EN.pdf",
+        "note": "Swiss student Visa D is submitted in person by appointment at the Swiss Embassy in Dhaka; approval comes from competent Swiss authorities. The checklist states: “English Language Test such as TOEFL or IELTS is compulsory.” Its explicit scholarship exception is for Swiss Federal Government scholarships, not automatically ETH ESOP. The checklist does not establish acceptance of this expired IELTS or MOI alone. Obtain confirmation before treating ETH as a no-retake route."
+      },
+      "events": [
+        {
+          "date": "2026-11-30",
+          "title": "ESOP application deadline",
+          "time": "11:59 CET",
+          "basis": "2027/28 call",
+          "kind": "application",
+          "at": "2026-11-30T10:59:00Z"
+        }
+      ],
+      "timing": "11:59 a.m. CET. Open 1–30 Nov 2026 for autumn 2027.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Independently written thesis pre-proposal",
+          "Academic references and strong class standing",
+          "Separate visa-English condition"
+        ]
+      },
+      "steps": [
+        {
+          "id": "e4107dc9ab87",
+          "label": "Check the top-10% academic expectation and obtain official university English-instruction confirmation."
+        },
+        {
+          "id": "7a3e0ed8cbe3",
+          "label": "Prepare Cyber Security admission documents and one-page motivation letter."
+        },
+        {
+          "id": "764aeff8999e",
+          "label": "Write your own master’s thesis pre-proposal using the ESOP guidelines."
+        },
+        {
+          "id": "402e381dd2bd",
+          "label": "Arrange two academic references and submit via eApply during the first application window."
+        },
+        {
+          "id": "6d643a6d0d55",
+          "label": "Resolve the Swiss Embassy’s separate English-evidence requirement before relying on a no-retake route."
+        }
+      ],
+      "warnings": [
+        "Top-10% bachelor performance is assessed competitively. ETH accepts a full English bachelor, but the Swiss Dhaka student checklist separately requires English-test evidence; expired IELTS/MOI acceptance for the visa remains unresolved.",
+        "30 November deadline is at 11:59 CET, not midnight."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+        "english": "https://ethz.ch/en/studies/master/application/language-requirements.html",
+        "funding": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/"
+      },
+      "sources": [
+        {
+          "label": "ESOP 2027/28",
+          "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English policy",
+          "url": "https://ethz.ch/en/studies/master/application/language-requirements.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Cyber Security documents",
+          "url": "https://ethz.ch/en/studies/master/application/master-cybsec.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.eda.admin.ch/content/dam/countries/countries-content/bangladesh/en/visa-documents/Student-visa-requirements_EN.pdf",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "alberta",
+      "name": "Alberta thesis MSc Computing Science",
+      "country": "Canada",
+      "countryDetail": "Canada",
+      "university": "University of Alberta",
+      "priority": 2,
+      "rank": 11,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Good security/ML thesis fit and Bangladesh VACs. MOI and the individual funding offer need confirmation.",
+      "field": "Thesis MSc Computing Science with TA/RA funding",
+      "fit": "Publications and security/ML research help with supervisor matching.",
+      "tags": [
+        "Cybersecurity",
+        "Research"
+      ],
+      "intake": "Fall 2027",
+      "nextAction": "Request MOI assessment and confirm an individual funding offer, including tuition offset.",
+      "funding": {
+        "tuition": "International tuition offset with qualifying funding offer",
+        "amount": 30800,
+        "currency": "CAD",
+        "period": "Annual stated minimum for most funded thesis MSc admits",
+        "other": "TA/RA support plus international tuition offset for five terms",
+        "historical": false
+      },
+      "fee": {
+        "amount": 135,
+        "currency": "CAD",
+        "kind": "waivable",
+        "note": "CAD 135 normally. Computing Science advertises limited 2027/28 fee-waiver support; apply using the department-linked form. Eligibility/availability not guaranteed."
+      },
+      "english": {
+        "route": "Discretionary MOI exemption",
+        "policyQuote": "we may accept a medium of instruction letter",
+        "assessment": "Programme/institution fully taught in English may support a waiver. Current IELTS also misses CS numeric minimum: 7.0 overall, all bands 6.5."
+      },
+      "requirements": {
+        "academic": "Relevant bachelor and competitive academic record. GRE not required; recommended for applicants outside Canada.",
+        "documents": "Research interests, records, references, English waiver evidence and supervisor matching."
+      },
+      "visa": {
+        "label": "Canada: local · VAC in Dhaka / Chattogram / Sylhet",
+        "kind": "Local",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html",
+        "note": "Canadian High Commission in Dhaka; study-permit applications use the online route. IRCC lists Bangladesh VACs in Dhaka, Chittagong and Sylhet for biometric/passport services. The processing-office table assigns Bangladesh to Singapore, which does not itself require travel to Singapore."
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "title": "Application deadline",
+          "basis": "Fall 2027 thesis MSc",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-01-15",
+          "title": "Supporting documents due",
+          "basis": "Fall 2027 thesis MSc",
+          "kind": "documents",
+          "at": null
+        }
+      ],
+      "timing": "Applications 15 Oct–15 Dec 2026. Supporting documents due 15 Jan 2027.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Discretionary MOI review",
+          "Research/supervisor matching"
+        ]
+      },
+      "steps": [
+        {
+          "id": "8a9773027b44",
+          "label": "Request confirmation of the MOI route before relying on your existing IELTS."
+        },
+        {
+          "id": "0a4de44403aa",
+          "label": "Check the limited 2027/28 Computing Science fee-waiver form linked from admissions."
+        },
+        {
+          "id": "ef82a459d6a2",
+          "label": "Apply to the thesis MSc by 15 December with research interests and required materials."
+        },
+        {
+          "id": "af87e9f930e4",
+          "label": "Upload transcripts, degree and accepted English evidence by 15 January."
+        },
+        {
+          "id": "06214f05175b",
+          "label": "Verify your funding letter and identify a supervisor in time for summer support."
+        }
+      ],
+      "warnings": [
+        "MOI acceptance is discretionary. IELTS 7.0 overall/all 6.5 is otherwise required and old tests cannot be verified. Most thesis admits receive support; rely on your individual funding letter.",
+        "Fee waiver is limited, not automatic. Form criteria were not accessible in the research tool."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+        "english": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/english-language-proficiency/recognized-english-countries-institutions.html",
+        "funding": "https://www.ualberta.ca/en/computing-science/graduate-studies/financial-support-and-awards/index.html"
+      },
+      "sources": [
+        {
+          "label": "Fall 2027 admission and waiver link",
+          "url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English-degree / MOI policy",
+          "url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/english-language-proficiency/recognized-english-countries-institutions.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Funding",
+          "url": "https://www.ualberta.ca/en/computing-science/graduate-studies/financial-support-and-awards/index.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Standard application fee",
+          "url": "https://www.ualberta.ca/en/graduate-studies/resources/policies-procedures/graduate-program-manual/section-5-admissions/5-4-application-fee.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/international-visa-offices.html",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://ircc.canada.ca/english/information/applications/student.asp?countrySelect=BD",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "intermaths",
+      "name": "InterMaths Erasmus Mundus",
+      "country": "Italy",
+      "countryDetail": "European consortium",
+      "university": "InterMaths university consortium",
+      "priority": 2,
+      "rank": 12,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Funded mathematical computing route with academic English flexibility; check mathematics depth and Italian visa English evidence.",
+      "field": "Interdisciplinary mathematics and applications",
+      "fit": "Useful for mathematical ML and modelling. Less direct security fit; strong mathematics needed.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027–2029",
+      "nextAction": "Complete the mathematics-background assessment and obtain university English verification for Universitaly if relying on MOI at the visa stage.",
+      "funding": {
+        "tuition": "Full tuition and mandatory participation costs waived for EMJM scholars",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "Monthly, up to 24 months",
+        "other": "18 EMJM scholarships; insurance",
+        "historical": false
+      },
+      "fee": {
+        "amount": 0,
+        "currency": "EUR",
+        "kind": "free",
+        "note": "No application fee; automatic scholarship consideration"
+      },
+      "english": {
+        "route": "MOI or language certificate up to four years old for academic admission",
+        "policyQuote": "An official Medium of Instruction (MOI) certificate is fully accepted",
+        "assessment": "MOI for at least one year of English study is accepted academically; language certificates may be up to four years old. The November 2024 IELTS fits that admission age window."
+      },
+      "requirements": {
+        "academic": "Relevant bachelor and strong mathematics. Bangladesh eligible. GRE not listed.",
+        "documents": "Mathematics background template, one-page intent statement, two references and English evidence."
+      },
+      "visa": {
+        "label": "Italy: local · Dhaka embassy / VFS; English check",
+        "kind": "Local + condition",
+        "source": "https://ambdhaka.esteri.it/it/news/dall_ambasciata/2026/06/comunicato-avviso-per-i-richiedenti-visto-per-studio/",
+        "note": "InterMaths starts in L’Aquila. Italy has an embassy in Dhaka, and Universitaly-registered students follow the local VFS appointment process. The study checklist calls for language certification if not already verified by the university and reported on Universitaly; otherwise English requires IELTS at least 6, issued within two years of visa application. The June 2026 notice also accepts university-issued language certificates explicitly covering listening, reading, speaking and writing. Plain IIUC MOI alone does not establish the visa exemption. Ask the host university to verify and record English on Universitaly, or obtain satisfying language evidence. No blanket EMJM exemption was verified."
+      },
+      "events": [
+        {
+          "date": "2027-02-17",
+          "title": "Application closes",
+          "time": "13:00 Europe/Rome / 18:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-02-17T12:00:00Z"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "References due",
+          "time": "13:00 Europe/Rome / 18:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "documents",
+          "at": "2027-03-03T12:00:00Z"
+        },
+        {
+          "date": "2027-04-30",
+          "title": "Results scheduled",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "decision",
+          "at": null
+        }
+      ],
+      "timing": "Closes 13:00 CET; references due 3 March 2027 at 13:00 CET. Results scheduled 30 April 2027.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Mathematics prerequisites and template",
+          "Separate Italian visa English condition"
+        ]
+      },
+      "steps": [
+        {
+          "id": "359da46f0533",
+          "label": "Map mathematics coursework against the programme's requirements."
+        },
+        {
+          "id": "48da5f0a7a47",
+          "label": "Submit the mathematics template, one-page intent statement, records, English evidence and referee details through the single network application."
+        },
+        {
+          "id": "90a31d341ed9",
+          "label": "Select EMJM funding; other network fee waivers do not satisfy full living-funding needs."
+        },
+        {
+          "id": "2a7fc6cb05c5",
+          "label": "After selection, resolve Italian visa English through the host university/Universitaly or a qualifying recent test."
+        }
+      ],
+      "warnings": [
+        "Strong mathematics is essential. Starts in L'Aquila with local Italian visa submission, but academic MOI acceptance is separate from the Dhaka embassy's language requirements.",
+        "Italy's default IELTS rule requires a test issued within two years of visa application unless language has already been verified by the university and reported on Universitaly. No blanket EMJM exemption established.",
+        "Partial fee-waiver and travel-only awards are not equivalent to the EMJM award."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.intermaths.eu/?Itemid=450",
+        "english": "https://www.intermaths.eu/?Itemid=450",
+        "funding": "https://www.intermaths.eu/?Itemid=450"
+      },
+      "sources": [
+        {
+          "label": "Current integrated 2027 call, funding and English requirements",
+          "url": "https://www.intermaths.eu/?Itemid=450",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://ambdhaka.esteri.it/it/news/dall_ambasciata/2026/06/comunicato-avviso-per-i-richiedenti-visto-per-studio/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Detailed visa checklist — earlier verification; June notice refreshed",
+          "url": "https://ambdhaka.esteri.it/wp-content/uploads/2026/01/STUDY-VISA-University-pre-enrolment_updated.pdf",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.intermaths.eu/mundus",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "dalian",
+      "name": "Dalian Chinese Government Scholarship",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "Dalian University of Technology",
+      "priority": 2,
+      "rank": 13,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "MOI and local visa route are supported, but the English computing major and supervisor signature need confirmation.",
+      "field": "Exact English computing master's still needs catalogue verification",
+      "fit": "Potential computing/engineering fit if an English programme is confirmed.",
+      "tags": [],
+      "intake": "2027",
+      "nextAction": "Verify the English computing major and secure a DUT supervisor's study-plan signature before payment.",
+      "funding": {
+        "tuition": "Full tuition",
+        "amount": 3000,
+        "currency": "CNY",
+        "period": "Monthly",
+        "other": "Accommodation and medical insurance",
+        "historical": false
+      },
+      "fee": {
+        "amount": 400,
+        "currency": "CNY",
+        "kind": "paid",
+        "note": "CNY 400 now cross-checked on the 2027 English-taught master's admission page."
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "Certificate that the language of instruction in the previous stage is English;",
+        "assessment": "University-issued proof of prior English-medium instruction is explicitly accepted."
+      },
+      "requirements": {
+        "academic": "CSC master’s age/degree and programme-specific requirements apply. GRE not listed.",
+        "documents": "At least 1,000-word proposal signed by a DUT supervisor, MOI, academic records and references."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-02-15",
+          "title": "DUT CSC application deadline",
+          "time": "Beijing date; hour not stated",
+          "basis": "2027 scholarship and English-master's guides",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Open 1 November 2026–15 February 2027, Beijing date; current call confirmed.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Programme verification pending",
+          "Supervisor must sign the study plan",
+          "Two portals plus medical and blood-test records"
+        ]
+      },
+      "steps": [
+        {
+          "id": "0acf33fb234b",
+          "label": "Verify a suitable English computing major in the official 2027 attachment."
+        },
+        {
+          "id": "8f17677a0913",
+          "label": "Prepare a study plan of at least 1,000 words and obtain a DUT supervisor's signature."
+        },
+        {
+          "id": "5d46952effff",
+          "label": "Collect IIUC MOI, academic records, two senior academic references, medical/blood reports and police evidence."
+        },
+        {
+          "id": "abb0fc56a9bb",
+          "label": "Complete CSC using agency10141 and submit at http://iso.dlut.edu.cn/ under Scholarship."
+        },
+        {
+          "id": "707da6d9549f",
+          "label": "Pay CNY 400 and ensure the DUT portal generates an application number."
+        }
+      ],
+      "warnings": [
+        "The official English-major attachment remains behind a CAPTCHA. Programme fit is unresolved, despite verified scholarship and MOI policy.",
+        "Separate acceptance letter is optional, but the study-plan signature is required.",
+        "Do not confuse the June self-funded deadline with February's scholarship deadline."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm",
+        "english": "https://sie.dlut.edu.cn/info/1180/2485.htm",
+        "funding": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+      },
+      "sources": [
+        {
+          "label": "DUT 2027 CSC call",
+          "url": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 English-taught master's guide and fee",
+          "url": "https://sie.dlut.edu.cn/info/1180/2485.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 English programme attachment; CAPTCHA encountered",
+          "url": "https://sie.dlut.edu.cn/system/_content/download.jsp?owner=1894224773&urltype=news.DownloadAttachUrl&wbfileid=5B186CE2EE89B5CCD86AE3A4B145832E",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "xjtu",
+      "name": "Xi’an Jiaotong Chinese Government Scholarship",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "Xi’an Jiaotong University",
+      "priority": 2,
+      "rank": 14,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Relevant English computing programmes and local visa submission; supervisor acceptance and MOI approval are unresolved.",
+      "field": "English Computer Science and Technology or Information and Communication Engineering, two years",
+      "fit": "Strong computer science and networking fit. Cyberspace Security itself is Chinese-taught.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027; two years",
+      "nextAction": "Obtain required supervisor letter and written approval of MOI as alternative English evidence.",
+      "funding": {
+        "tuition": "Full tuition",
+        "amount": null,
+        "currency": "CNY",
+        "period": "Monthly; amount not verified",
+        "other": "Accommodation and insurance",
+        "historical": false
+      },
+      "fee": {
+        "amount": 800,
+        "currency": "CNY",
+        "kind": "paid",
+        "note": "CNY 800 scholarship application fee; payable when invited after initial review."
+      },
+      "english": {
+        "route": "Alternative evidence subject to approval",
+        "policyQuote": "Other language proficiency certificates are also acceptable upon approval by XJTU.",
+        "assessment": "MOI still requires XJTU approval; no automatic exemption published. IELTS threshold 6.0; no component minimum stated."
+      },
+      "requirements": {
+        "academic": "CSC master’s requirements plus programme review. CS/ICT supervisor letter required. GRE not listed.",
+        "documents": "Supervisor letter, research proposal at least 1,000 words, two references, academic records and English evidence."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-03-31",
+          "title": "XJTU scholarship deadline",
+          "time": "17:00 Asia/Shanghai (15:00 Bangladesh)",
+          "basis": "Official 2027 postgraduate guide",
+          "kind": "application",
+          "at": "2027-03-31T09:00:00Z"
+        }
+      ],
+      "timing": "Current 2027 scholarship deadline: 31 March 2027, 17: 00 Beijing.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Supervisor acceptance required",
+          "MOI approval unresolved",
+          "Two application systems"
+        ]
+      },
+      "steps": [
+        {
+          "id": "4c93ced0d236",
+          "label": "Secure supervisor acceptance for the selected English CS/ICT programme and obtain approval of IIUC MOI."
+        },
+        {
+          "id": "d42a0bee8472",
+          "label": "Prepare proposal, academic records, two references and required health/police documents."
+        },
+        {
+          "id": "df375f5012f6",
+          "label": "Complete CSC Type B, agency 10698, and download/sign the form."
+        },
+        {
+          "id": "4b46855f36db",
+          "label": "Submit online at https://isso.xjtu.edu.cn/recruit/login."
+        },
+        {
+          "id": "22b79850553a",
+          "label": "Pay CNY 800 after the initial-review payment notice; monitor the portal and email."
+        }
+      ],
+      "warnings": [
+        "Both programmes require supervisor acceptance. English Cyberspace Security master's is not offered in this catalogue. Stipend amount remains unspecified.",
+        "Passport must remain valid beyond March 2028.",
+        "Do not use the May 15 self-funded deadline for scholarship applications."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://sie.xjtu.edu.cn/en/info/1225/3284.htm",
+        "english": "https://sie.xjtu.edu.cn/en/info/1225/3284.htm",
+        "funding": "https://sie.xjtu.edu.cn/en/info/1225/3284.htm"
+      },
+      "sources": [
+        {
+          "label": "XJTU 2027 guide, deadlines, fees and programme table",
+          "url": "https://sie.xjtu.edu.cn/en/info/1225/3284.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "ustc",
+      "name": "USTC Fellowship / CSC master’s",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "University of Science and Technology of China",
+      "priority": 2,
+      "rank": 15,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Multiple funded routes and a new CAS-ANSO call; confirm MOI and avoid the tuition-only award.",
+      "field": "English Electronic Information, Software Engineering research field",
+      "fit": "Software/AI research may fit the profile. English Computer Science was not established.",
+      "tags": [
+        "AI / ML",
+        "Research"
+      ],
+      "intake": "2027",
+      "nextAction": "Confirm that IIUC MOI satisfies the unspecified alternative evidence rule and select the correct English route.",
+      "funding": {
+        "tuition": "Full tuition under qualifying fellowship",
+        "amount": 3000,
+        "currency": "CNY",
+        "period": "Monthly under CAS-ANSO Type A only, up to 36 months; other USTC award amounts unverified",
+        "other": "CAS-ANSO: tuition, insurance, one China-bound travel allowance and visa/residence allowance; USTC also lists dormitory or housing subsidy.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "CNY",
+        "kind": "waivable",
+        "note": "CAS-ANSO Type A application fee waived; CSC/USTC Type C application-fee position not established."
+      },
+      "english": {
+        "route": "Other English evidence unspecified",
+        "policyQuote": "a copy of a valid IELTS or TOEFL score report or other evidence of English proficiency",
+        "assessment": "Valid IELTS/TOEFL or other English evidence accepted; IIUC MOI approval remains unconfirmed."
+      },
+      "requirements": {
+        "academic": "Relevant bachelor and fellowship/department assessment. GRE not listed.",
+        "documents": "Academic records, study/research plan, references and approved English evidence."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-01-20",
+          "title": "USTC CSC Type B deadline",
+          "time": null,
+          "basis": "Official USTC 2027 scholarship page",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-02-28",
+          "title": "USTC CAS-ANSO Type A applicant and referee deadline",
+          "time": "Beijing date; hour not stated",
+          "basis": "Official ANSO 2027 call and USTC page",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-02-28",
+          "title": "USTC Type C scholarship deadline",
+          "time": null,
+          "basis": "Official USTC 2027 scholarship page",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "CSC Type B: 25 October 2026–20 January 2027. NEW: CAS-ANSO Type A and USTC Type C: 17 November 2026–28 February 2027. General admission ends 31 March and is not a scholarship extension.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "No advance supervisor required",
+          "Separate scholarship deadlines",
+          "English evidence needs approval"
+        ]
+      },
+      "steps": [
+        {
+          "id": "283c5c593afa",
+          "label": "Confirm IIUC MOI acceptability and select the English Electronic Information/Software Engineering route."
+        },
+        {
+          "id": "e23604627803",
+          "label": "Choose scholarship categories: Type A CAS-ANSO, Type B CSC, or Type C; only Type C Level A has living support."
+        },
+        {
+          "id": "9bbabcaa7a8c",
+          "label": "Prepare a 1,000-word proposal, CV, academic records, two academic references and passport valid through September 2028."
+        },
+        {
+          "id": "f883ed8ff8b9",
+          "label": "Submit at https://isa.ustc.edu.cn/; TypeB additionally requires a CSC application form."
+        },
+        {
+          "id": "3d67235b5ae8",
+          "label": "Complete category-specific deadlines and monitor online interview/written-assessment notices. A host supervisor is not required before submission."
+        }
+      ],
+      "warnings": [
+        "Type C Level B covers tuition only and fails full-funding criteria. Cannot apply for CAS-ANSO at both USTC and UCAS.",
+        "CNY 3000 is newly verified for CAS-ANSO, not every fellowship category.",
+        "Applicant meets the published USTC Type A age and CAS-ANSO birth-date criteria."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://ic.ustc.edu.cn/?abroad=75",
+        "english": "https://ic.ustc.edu.cn/?abroad=75",
+        "funding": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
+      },
+      "sources": [
+        {
+          "label": "USTC 2027 master's admission",
+          "url": "https://ic.ustc.edu.cn/?abroad=75",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Updated 2027 Type A/B/C scholarship dates",
+          "url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "ANSO 2027 funding and applicant/referee deadline",
+          "url": "https://www.anso.org.cn/News_Media/News/202611/t20261117_865081.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 English programme catalogue",
+          "url": "https://ic.ustc.edu.cn/wp-content/uploads/2026/10/2027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6%E5%9B%BD%E9%99%85%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95%EF%BC%88%E8%8B%B1%E6%96%87%E6%8E%88%E8%AF%BE%EF%BC%89.pdf",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "si",
+      "name": "Swedish Institute Global Professionals",
+      "country": "Sweden",
+      "countryDetail": "Sweden",
+      "university": "Select up to four eligible Swedish master's programmes from the published 2027/28 SI list",
+      "priority": 2,
+      "rank": 16,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Local residence-permit route and possible older-IELTS acceptance; verify work hours, leadership and eligible courses.",
+      "field": "Eligible computing / cybersecurity / AI programme to be selected",
+      "fit": "Potential strong field fit; leadership and eligible work experience matter.",
+      "tags": [
+        "Cybersecurity",
+        "AI / ML"
+      ],
+      "intake": "Autumn 2027",
+      "nextAction": "Verify old IELTS availability and calculate certified eligible work hours; select courses from the now-published list.",
+      "funding": {
+        "tuition": "Full tuition",
+        "amount": 12000,
+        "currency": "SEK",
+        "period": "Monthly",
+        "other": "SEK 15,000 one-time travel grant for Bangladesh; insurance and University Admissions fee excluded",
+        "historical": false
+      },
+      "fee": {
+        "amount": 900,
+        "currency": "SEK",
+        "kind": "paid",
+        "note": "University application fee: SEK 900"
+      },
+      "english": {
+        "route": "Older IELTS may be accepted if online-verifiable",
+        "policyQuote": "University Admissions can accept older test results as long as they’re available online for verification.",
+        "assessment": "University Admissions still accepts older IELTS results when available online for verification. Scores meet English 6/Level 2; IIUC MOI alone is not the standard exemption."
+      },
+      "requirements": {
+        "academic": "Bangladesh eligible. At least 3,000 documented work hours from no more than three employers before February 2027, plus leadership evidence. Internships do not count; qualifying employment, freelancing and entrepreneurship can count.",
+        "documents": "2027/28 SI CV (maximum three pages), signed/stamped work-leadership proof, two SI-template references, passport/ID and portal motivation; possible random video request."
+      },
+      "visa": {
+        "label": "Sweden: local · Online permit + Swedish Embassy Dhaka",
+        "kind": "Local",
+        "source": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/bangladesh/going-to-sweden/moving-to-someone-in-sweden/the-process/",
+        "note": "Apply online to the Migration Agency and follow passport/interview/biometric instructions at the Swedish Embassy in Dhaka. The October 2026 change to Schengen decision-making does not remove the local residence-permit route. No routine India trip is indicated. This is a study residence permit, distinct from a short-stay Schengen visa."
+      },
+      "events": [
+        {
+          "date": "2027-01-15",
+          "title": "University application deadline",
+          "time": null,
+          "basis": "Current SI 2027 call",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-02-01",
+          "title": "University documents/application fee deadline",
+          "time": null,
+          "basis": "Existing University Admissions schedule; not rechecked in this agent refresh",
+          "kind": "documents",
+          "at": null
+        },
+        {
+          "date": "2027-02-08",
+          "title": "SI scholarship portal opens",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "opening",
+          "at": null
+        },
+        {
+          "date": "2027-02-24",
+          "title": "SI scholarship portal closes",
+          "time": "14:59 CET / 19:59 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-02-24T13:59:00Z"
+        },
+        {
+          "date": "2027-04-01",
+          "title": "University admissions results",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "decision",
+          "at": null
+        },
+        {
+          "date": "2027-04-22",
+          "title": "SI scholarship results",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "decision",
+          "at": null
+        }
+      ],
+      "timing": "University applications close 15 January; SI portal opens 8 February and closes 24 February 2027 at 14:59 CET.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Two-stage university and scholarship application",
+          "Certified work-hour and leadership evidence",
+          "Old IELTS verification and specific-course checks remain"
+        ]
+      },
+      "steps": [
+        {
+          "id": "3edbf7f8b602",
+          "label": "Check the published eligible-programme list and apply through University Admissions."
+        },
+        {
+          "id": "0f204f735d70",
+          "label": "Confirm IELTS remains electronically verifiable; otherwise arrange valid English evidence."
+        },
+        {
+          "id": "55d5856f6cb0",
+          "label": "Calculate eligible paid/work hours, excluding internships, and collect signed/stamped proof."
+        },
+        {
+          "id": "ee47da67e02f",
+          "label": "Use the new 2027/28 templates; submit one SI application covering the selected eligible programmes."
+        }
+      ],
+      "warnings": [
+        "Course list and templates are published, replacing the prior 'unannounced' status. Specific computing course inclusion and the applicant's certified hours/leadership are not yet individually verified. Local Sweden residence-permit route remains available.",
+        "The official SI page was fully readable in Chrome; its PDF download failed. Do not interpret partial verification as an unannounced call.",
+        "Do not claim every two-year work history automatically meets 3,000 eligible hours.",
+        "The call says before February 2027; the FAQ example counts before 8 February. Conservatively document 3,000 hours by 31 January until the current form clarifies the cutoff.",
+        "No specific course is newly certified as SI-eligible in this refresh."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "english": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements",
+        "funding": "https://www.slu.se/en/study/application-and-admission/tuition-fees-and-scholarships/scholarships/"
+      },
+      "sources": [
+        {
+          "label": "2027/28 official call; read successfully in Chrome after web-tool 403",
+          "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Current English and old-IELTS policy",
+          "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Funding / scholarship",
+          "url": "https://www.slu.se/en/study/application-and-admission/tuition-fees-and-scholarships/scholarships/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/bangladesh/going-to-sweden/moving-to-someone-in-sweden/the-process/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official work-hour calculation and internship exclusion FAQ; read in Chrome",
+          "url": "https://si.se/en/apply/faq-scholarships-on-masters-level/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Published official eligible programme list; link/title verified, course contents not extracted",
+          "url": "https://si.se/app/uploads/2026/11/tillganglighetsanpassad-eligible-master-programmes-sgp-2027_2028-3.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027/28 CV template; link verified",
+          "url": "https://si.se/app/uploads/2026/11/cv-si-scholarships-2027_2028-1.docx",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027/28 work/leadership template; link verified",
+          "url": "https://si.se/app/uploads/2026/11/proof-of-work-and-leadership-experience-2027_2028.docx",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027/28 reference template; link verified",
+          "url": "https://si.se/app/uploads/2026/11/letter-of-reference-form-si-scholarships-2027_2028.docx",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "unsw",
+      "name": "UNSW MPhil + RTPI / UIPA",
+      "country": "Australia",
+      "countryDetail": "Australia",
+      "university": "University of New South Wales",
+      "priority": 2,
+      "rank": 17,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Research fit and local visa access, with unresolved institution-wide English exemption; verified round starts in 2028.",
+      "field": "MPhil computing / engineering research",
+      "fit": "Security and ML research fit, but next confirmed intake is 2028.",
+      "tags": [
+        "Cybersecurity",
+        "Research"
+      ],
+      "intake": "Term 1, 2028",
+      "nextAction": "Confirm IIUC English recognition or waiver. Begin waiver preparation at least eight weeks before deadline.",
+      "funding": {
+        "tuition": "Full tuition through qualifying international award",
+        "amount": 39991,
+        "currency": "AUD",
+        "period": "Annual 2027 reference rate; 2028 rate not verified",
+        "other": "RTPI overseas health cover; master’s support normally two years",
+        "historical": false
+      },
+      "fee": {
+        "amount": 0,
+        "currency": "AUD",
+        "kind": "free",
+        "note": "No international HDR application fee"
+      },
+      "english": {
+        "route": "Institution-level English rule or discretionary waiver",
+        "policyQuote": "",
+        "assessment": "English-degree route depends on institution being listed in WHED with English as sole language. IIUC WHED record not verified; IIUC reports English and Arabic."
+      },
+      "requirements": {
+        "academic": "Research degree equivalence, supervisor and scholarship assessment required. GRE not listed.",
+        "documents": "Supervisor, proposal, research evidence, references and approved English evidence or waiver dossier."
+      },
+      "visa": {
+        "label": "Australia: local · Online + Bangladesh biometrics",
+        "kind": "Local",
+        "source": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+        "note": "Australian High Commission in Dhaka; Student 500 applications are made online through ImmiAccount, with Bangladesh VFS biometric collection if requested. No ordinary foreign submission trip is indicated. Home Affairs explicitly exempts a registered postgraduate research course from visa English-test-score evidence; confirm the MPhil CoE classification. University English admission remains separate."
+      },
+      "events": [
+        {
+          "date": "2027-04-16",
+          "title": "International scholarship deadline",
+          "basis": "Term 1, 2028",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Next verified international round is for Term 1, 2028. Late-2027 offshore round has closed.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Supervisor and faculty process",
+          "English waiver unresolved",
+          "Next verified intake is 2028"
+        ]
+      },
+      "steps": [
+        {
+          "id": "a908c93ad6a9",
+          "label": "Confirm a supervisor and the school’s MPhil/EOI process."
+        },
+        {
+          "id": "90470d603d75",
+          "label": "Resolve the English-degree evidence or discretionary waiver well before the scholarship deadline."
+        },
+        {
+          "id": "723c38c8f77f",
+          "label": "Prepare proposal, records, references and research outputs."
+        },
+        {
+          "id": "258ea70338a3",
+          "label": "Submit the HDR application with scholarship selection by 16 April 2027."
+        },
+        {
+          "id": "0fea7bd3a150",
+          "label": "Check the 2028 stipend rate and full tuition package in the offer."
+        }
+      ],
+      "warnings": [
+        "Programme MOI does not establish institution-wide sole English. Discretionary waiver has additional criteria. Intake and stipend-rate years differ.",
+        "Do not label the 16 April 2027 round as a 2027 intake."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.unsw.edu.au/research/hdr/application",
+        "english": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+        "funding": "https://www.unsw.edu.au/research/hdr/scholarships"
+      },
+      "sources": [
+        {
+          "label": "Scholarship round and process",
+          "url": "https://www.unsw.edu.au/research/hdr/application",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English requirements",
+          "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "International scholarship coverage",
+          "url": "https://www.unsw.edu.au/research/hdr/scholarships",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Programme / further guidance",
+          "url": "https://www.unsw.edu.au/study/how-to-apply/apply-online-faqs",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bangladesh.embassy.gov.au/daca/Visas_and_Migration.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "emlds",
+      "name": "EMLDS Erasmus Mundus",
+      "country": "Multi-country",
+      "countryDetail": "European consortium",
+      "university": "NOVA Lisbon / Zaragoza / Università Cattolica del Sacro Cuore",
+      "priority": 2,
+      "rank": 18,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Newly open with an MOI route. Priority remains conditional because an Italy start is local but Portugal may require an India trip.",
+      "field": "Linguistic data science / language-focused AI",
+      "fit": "AI/data science fit; weaker direct security match.",
+      "tags": [
+        "Cybersecurity",
+        "AI / ML",
+        "Data science"
+      ],
+      "intake": "2027–2029",
+      "nextAction": "Apply now through the form linked from the official page. Prepare final-degree evidence and documented grade conversion.",
+      "funding": {
+        "tuition": "Scholarship holders exempt from tuition",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "Monthly, up to 24 months",
+        "other": "15 scholarships among 25 places; insurance",
+        "historical": false
+      },
+      "fee": {
+        "amount": 0,
+        "currency": "EUR",
+        "kind": "free",
+        "note": "No fee"
+      },
+      "english": {
+        "route": "MOI route",
+        "policyQuote": "The latter must provide a Medium of Instruction (MOI) certificate issued by their university.",
+        "assessment": "Current call exempts applicants whose completed degree used English as its medium of instruction, with university MOI."
+      },
+      "requirements": {
+        "academic": "Completed recognized bachelor's of at least 180 ECTS by the deadline; final diploma or full official completion evidence is required. Provisional/temporary documents are not accepted.",
+        "documents": "Degree, transcript, grading scale and 0–100 conversion, CV, MOI, 500-word motivation and two signed programme-addressed references."
+      },
+      "visa": {
+        "label": "EMLDS: pathway-dependent · Italy local; Portugal via India",
+        "kind": "Pathway confirmation",
+        "source": "https://emlds.fcsh.unl.pt/for-students/mobility-schemes/",
+        "note": "Current EMLDS structure can start at NOVA in Lisbon OR UNICATT in Milan. Confirm the assigned 2027 pathway. An Italy start has a local Bangladesh study route subject to the Italian English-proof conditions. Portugal’s published D4 process is in India/New Delhi with in-person application/biometrics; no Bangladesh D4 submission service was verified. Exact Indian entry permission must be confirmed for a D4 applicant. Do not assume the applicant can guarantee the Italy route."
+      },
+      "events": [
+        {
+          "date": "2026-11-24",
+          "title": "Scholarship call opened",
+          "time": "00:00 WET",
+          "basis": "Current official 2027 call",
+          "kind": "opening",
+          "at": "2026-11-24T00:00:00Z"
+        },
+        {
+          "date": "2027-01-29",
+          "title": "Scholarship application closes",
+          "time": "23:59 WET / 05:59 Asia/Dhaka on 30 January",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-01-29T23:59:00Z"
+        }
+      ],
+      "timing": "Newly open: 24 November 2026 00:00 WET to 29 January 2027 23:59 WET. This call is scholarship-only.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "New grade-conversion and final-degree checks",
+          "Two programme-addressed signed references",
+          "Pathway-dependent visa process"
+        ]
+      },
+      "steps": [
+        {
+          "id": "bb5c61e2b20c",
+          "label": "Prepare the final degree and transcript, with grading scale and documented conversion to 0–100."
+        },
+        {
+          "id": "fcff6313bd76",
+          "label": "Write a maximum 500-word motivation linking ML experience to language data science and stating pathway preference."
+        },
+        {
+          "id": "2406b332a15c",
+          "label": "Obtain two signed references addressed to EMLDS; attach university MOI."
+        },
+        {
+          "id": "e32d8dbd5f51",
+          "label": "Use only the application form linked by the official 2027 page; submit by 29 January and retain the confirmation."
+        }
+      ],
+      "warnings": [
+        "Initial path may be NOVA/Lisbon or UNICATT/Milan. Confirm the assigned 2027 route: Italy permits local Bangladesh submission with a visa English condition; Portugal's published study route is via India. Do not assume the applicant can guarantee Italy.",
+        "No final selection or acceptance date published in the current timeline.",
+        "EUR 1,400/month and application-fee information remain from the earlier verified record; current funding page confirms 15 awards and tuition exemption.",
+        "First-semester choice and visa English must be settled after offer."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://emlds.fcsh.unl.pt/whentoapply/",
+        "english": "https://emlds.fcsh.unl.pt/faq/",
+        "funding": "https://emlds.fcsh.unl.pt/for-students/costs-and-funding/"
+      },
+      "sources": [
+        {
+          "label": "Current application documents and MOI exemption",
+          "url": "https://emlds.fcsh.unl.pt/for-applicants/application-submission/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "English requirements",
+          "url": "https://emlds.fcsh.unl.pt/faq/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "2027 funding and tuition exemption",
+          "url": "https://emlds.fcsh.unl.pt/for-students/costs-and-funding/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 scholarship timeline",
+          "url": "https://emlds.fcsh.unl.pt/whentoapply/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Mobility pathways — retained from earlier verification",
+          "url": "https://emlds.fcsh.unl.pt/for-students/mobility-schemes/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://emlds.fcsh.unl.pt/curriculum-2026-2028/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://visa.vfsglobal.com/one-pager/portugal/india/english/index.html",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://ambdhaka.esteri.it/it/news/dall_ambasciata/2026/06/comunicato-avviso-per-i-richiedenti-visto-per-studio/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "ucas-anso",
+      "name": "UCAS CAS-ANSO Scholarship",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "University of Chinese Academy of Sciences / CAS research institutes",
+      "priority": 2,
+      "rank": 19,
+      "readiness": "check",
+      "hold": false,
+      "newCandidate": true,
+      "priorityReason": "New full-funding call with no fee and local visa service; host programme and MOI acceptance still need confirmation.",
+      "field": "Computing / Information Security at an appropriate UCAS school or CAS institute; exact 2027 English master's placement requires confirmation",
+      "fit": "Potential strong match to cybersecurity, software and intelligent systems research.",
+      "tags": [
+        "Cybersecurity",
+        "AI / ML"
+      ],
+      "intake": "2027; master's normally three years",
+      "nextAction": "Choose a computing host, confirm English teaching and MOI acceptance, and choose UCAS OR USTC for CAS-ANSO.",
+      "funding": {
+        "tuition": "Full tuition waiver",
+        "amount": 3000,
+        "currency": "CNY",
+        "period": "Monthly up to 36 months",
+        "other": "Health insurance, one China-bound travel allowance and one-time visa/residence allowance.",
+        "historical": false
+      },
+      "fee": {
+        "amount": 0,
+        "currency": "CNY",
+        "kind": "free",
+        "note": "CAS-ANSO application fee waived."
+      },
+      "english": {
+        "route": "Other English evidence unspecified",
+        "policyQuote": "valid IELTS or TOEFL result or other proof of their English proficiency",
+        "assessment": "MOI is not explicitly guaranteed. The chosen training unit may impose additional language requirements."
+      },
+      "requirements": {
+        "academic": "Non-Chinese bachelor holder; CAS-ANSO master's birth-date cutoff 1 January 1997 inclusive; applicant passes.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "China: local · Embassy + Dhaka X1 visa centre",
+        "kind": "Local",
+        "source": "https://www.visaforchina.cn/DAC4_EN/",
+        "note": "Resident Chinese Embassy in Dhaka. Long-stay master’s applicants use the Dhaka Chinese Visa Application Service Centre for X1 applications. Online review followed by local passport/biometric steps. Admission letter, JW201/JW202 and scholarship evidence are required. No routine third-country submission trip is indicated. After arrival, complete residence formalities."
+      },
+      "events": [
+        {
+          "date": "2027-02-28",
+          "title": "UCAS CAS-ANSO applicant and referee deadline",
+          "time": "Beijing date; hour not stated",
+          "basis": "Official 2027 ANSO call",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "NEW current 2027 CAS-ANSO call opened 17 November 2026; applicant and referee deadline 28 February 2027.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "New host/programme matching required",
+          "MOI and institute-specific requirements unconfirmed",
+          "CAS-ANSO university choice is exclusive"
+        ]
+      },
+      "steps": [
+        {
+          "id": "c435c3c00e55",
+          "label": "Check the appropriate computing training unit's 2027 English master's offering and additional requirements."
+        },
+        {
+          "id": "24b0f4c298a9",
+          "label": "Confirm whether IIUC MOI qualifies as other English evidence."
+        },
+        {
+          "id": "a83655b32e55",
+          "label": "Prepare motivation letter, CV, degree/transcripts, two senior academic references and up to five published-paper abstracts."
+        },
+        {
+          "id": "da7ec9c17b93",
+          "label": "Create one account at https://is.ucas.ac.cn/ and select CAS-ANSO; supervisor acceptance is optional at initial submission."
+        },
+        {
+          "id": "ae5ddad0fb1e",
+          "label": "Complete applicant and referee submissions by 28 February; do not also apply to USTC CAS-ANSO."
+        }
+      ],
+      "warnings": [
+        "No concurrent CAS-ANSO applications to USTC and UCAS. English programme placement and MOI remain unresolved.",
+        "This is a conditional new candidate, not a confirmed currently eligible route.",
+        "Do not assume free accommodation from the ANSO-wide funding table; UCAS housing availability/cost must be checked."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.anso.org.cn/News_Media/News/202611/t20261117_865081.html",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "CAS-ANSO 2027 call and full funding",
+          "url": "https://www.anso.org.cn/News_Media/News/202611/t20261117_865081.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UCAS 2027 admission and fee exemption",
+          "url": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UCAS major directory",
+          "url": "https://english.ucas.ac.cn/index.php/admission/international-students/major",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Information Security host units",
+          "url": "https://english.ucas.ac.cn/index.php/admission/international-students/major/5822-major1?subjectcode=081220",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "mtcp-usm",
+      "name": "MTCP + USM research MSc",
+      "country": "Malaysia",
+      "countryDetail": "Malaysia",
+      "university": "Universiti Sains Malaysia",
+      "priority": 3,
+      "rank": 20,
+      "readiness": "watch",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "USM research fit and a local/online visa route; 2027 scholarship dates and terms are not yet published.",
+      "field": "MSc Computer Science by research; Information Security includes malware, network security, privacy and digital forensics.",
+      "fit": "Strong topic fit and an English-degree route at USM.",
+      "tags": [
+        "Cybersecurity",
+        "Research"
+      ],
+      "intake": "2027 scholarship intake unannounced; USM research MSc lists April and October semester intakes.",
+      "nextAction": "Prepare USM research application and monitor MTCP 2027 before treating admission as funded.",
+      "funding": {
+        "tuition": "Full tuition under closedMTCP 2026 terms; 2027 funding unannounced",
+        "amount": null,
+        "currency": "MYR",
+        "period": "Prior-scheme monthly allowance; amount not published in reviewed guidelines",
+        "other": "Prior scheme included return economy flight; research funding up to 36 months.",
+        "historical": true
+      },
+      "fee": {
+        "amount": null,
+        "currency": "MYR",
+        "kind": "unknown",
+        "note": "USM processing fee required; current international amount unverified. Prior MTCP did not reimburse university-application or visa fees."
+      },
+      "english": {
+        "route": "Current USM MOI route; MTCP MOI verified only for 2026",
+        "policyQuote": "If your previous studies were conducted in English, provide an official letter as proof.",
+        "assessment": "USM's January 2026 application guide accepts official English-medium evidence. MTCP 2026 also accepted an English-taught prior degree; 2027 rules remain unannounced."
+      },
+      "requirements": {
+        "academic": "USM relevant computing bachelor's normally CGPA 3.0. Prior MTCP 2026: age at most 45 and CGPA 3.0; Bangladesh and USM included.",
+        "documents": "USM admission offer, research proposal/supervisor materials, MOI, academic records and scholarship documents when call opens."
+      },
+      "visa": {
+        "label": "Malaysia: local / online · EMGS eVAL then online entry visa",
+        "kind": "Local / online",
+        "source": "https://www.kln.gov.my/web/bgd_dhaka/requirement_foreigner",
+        "note": "Malaysian High Commission is in Dhaka. Normal student route: university/EMGS application, eVAL approval, then required Single Entry Visa through official eVISA from Bangladesh. Complete post-arrival medical examination and Student Pass endorsement. No ordinary third-country submission trip is indicated."
+      },
+      "events": [],
+      "timing": "Official MTCP page still lists the closed 2026 call: 4 May–12 June 2026. No 2027 call or deadline found.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Research proposal and supervisor fit",
+          "Separate admission and scholarship applications",
+          "Next scholarship call unannounced"
+        ]
+      },
+      "steps": [
+        {
+          "id": "35d7404cea5b",
+          "label": "Choose USM Computer Science research mode and prepare a supervisor-aligned proposal."
+        },
+        {
+          "id": "979317e69a1d",
+          "label": "Apply at https://onlineips.usm.my/admission/ with academic records, grading scheme, proposal and referee details."
+        },
+        {
+          "id": "0eb7f7dd69f0",
+          "label": "Select the English exemption and upload IIUC's official MOI."
+        },
+        {
+          "id": "6052683e0266",
+          "label": "Complete Pay & Submit and monitor Status; most application details then lock."
+        },
+        {
+          "id": "f829966b8692",
+          "label": "When MTCP 2027 opens, recheck its eligible university, intake and English rules before applying separately."
+        },
+        {
+          "id": "5cfbf91b620b",
+          "label": "Prior-cycle preparation only: 2026 allowed conditional offer/proof of application initially but required a full offer for the award."
+        }
+      ],
+      "warnings": [
+        "Separate university and scholarship decisions. A supervisor support letter is not a university offer.",
+        "Do not project 2026 dates into 2027.",
+        "MTCP 2026 targeted September/October intake; April USM admission is not automatically compatible.",
+        "Older USM fee screenshots do not verify the current international tariff."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://onlineips.usm.my/images/ONLINE%20APPLICATION%20GUIDELINE%20012026%20v1.pdf",
+        "english": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777284250_APPLICATION%20GUIDELINES%202026%20MTCP%20SCHOLARSHIP%202026.pdf",
+        "funding": "https://mtcp.kln.gov.my/index.php/scholarship"
+      },
+      "sources": [
+        {
+          "label": "USM Computer Science research MSc",
+          "url": "https://admission.usm.my/postgraduate/programmes?catid=51&id=185&view=article",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "MTCP 2026 guidelines — prior cycle",
+          "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777284250_APPLICATION%20GUIDELINES%202026%20MTCP%20SCHOLARSHIP%202026.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official MTCP page — still 2026",
+          "url": "https://mtcp.kln.gov.my/index.php/scholarship",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.kln.gov.my/web/bgd_dhaka/requirement_foreigner",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "MTCP 2026 FAQ",
+          "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777284272_FREQUENTLY%20ASKED%20QUESTIONS%20(FAQ)%20MTCP%20SCHOLARSHIP%202026.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Supported countries",
+          "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1737024376_LIST%20OF%20COUNTRIES%20ELIGIBLE%20TO%20APPLY%20FOR%20THE%20MTCP%20SCHOLARSHIP.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Supported universities",
+          "url": "https://mtcp.kln.gov.my/storage/scholarship/admin/1777384147_LIST%20OF%20UNIVERSITIES%20SUPPORTED%20BY%20THE%20MTCP%20SCHOLARSHIP.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "USM January 2026 application guide",
+          "url": "https://onlineips.usm.my/images/ONLINE%20APPLICATION%20GUIDELINE%20012026%20v1.pdf",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "bdgs-utb",
+      "name": "Brunei government scholarship + UTB",
+      "country": "Brunei",
+      "countryDetail": "Brunei Darussalam",
+      "university": "Universiti Teknologi Brunei",
+      "priority": 3,
+      "rank": 21,
+      "readiness": "watch",
+      "hold": false,
+      "newCandidate": false,
+      "priorityReason": "Cybersecurity programme and local High Commission, but next scholarship call and scholarship-level English waiver are unconfirmed.",
+      "field": "MSc Cyber Security(C210), full-time, one year",
+      "fit": "Direct cybersecurity fit with a historically comprehensive award.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027/28 scholarship call unannounced; UTB coursework master's enrolment is August.",
+      "nextAction": "Prepare MOI and continued-English-use evidence; monitor both BDGS and UTB and resolve scholarship English acceptance.",
+      "funding": {
+        "tuition": "Full tuition and specified university fees under closed 2026/27 terms",
+        "amount": 650,
+        "currency": "BND",
+        "period": "Prior-scheme monthly total: BND 500 personal+BND 150 meals",
+        "other": "Prior scheme: accommodation, BND 600 annual books, return flights, insurance and baggage allowance.",
+        "historical": true
+      },
+      "fee": {
+        "amount": null,
+        "currency": "BND",
+        "kind": "unknown",
+        "note": "Current application fee unverified; prior award waived acceptance, examination, registration and orientation fees."
+      },
+      "english": {
+        "route": "University MOI waiver; scholarship MOI exemption unresolved",
+        "policyQuote": "The English Language requirements may be waived where qualifying higher education studies were in the English language medium.",
+        "assessment": "UTB accepts English-medium higher study. Degrees older than two years require evidence of continued study/work in English. Prior BDGS qualification rules do not explicitly waive tests for MOI."
+      },
+      "requirements": {
+        "academic": "UTB relevant bachelor's equivalent to at least 2:2, subject to recognition. Prior BDGS master's age ceiling 35; applicant passes that historical rule.",
+        "documents": "Academic records, references, university MOI and evidence of continued English use where required."
+      },
+      "visa": {
+        "label": "Brunei: local · High Commission Dhaka student visa",
+        "kind": "Local",
+        "source": "https://www.mfa.gov.bn/bangladesh-dhaka/SitePages/consularservices.aspx",
+        "note": "Brunei High Commission in Dhaka explicitly handles student visas after Brunei Immigration Visa Advice, coordinated with the sponsor/institution. No ordinary third-country consular trip is indicated. The Dhaka page specifically says Bangladesh Immigration does not accept Brunei visa-on-arrival for Bangladeshi nationals: secure the passport visa before departure. Published visa charge is separate from university application fees."
+      },
+      "events": [],
+      "timing": "BDGS page still shows closed 2026/27 cycle: 15 December 2025–15 February 2026. No 2027/28 foreign-student call found. UTB postgraduate portal says CLOSE.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Separate scholarship and university applications",
+          "Certified documents and referees",
+          "Continued English-use evidence and scholarship waiver unresolved"
+        ]
+      },
+      "steps": [
+        {
+          "id": "ea6431eb054c",
+          "label": "Prepare certified academic/identity documents and confirm degree equivalence for UTB."
+        },
+        {
+          "id": "21c9bbc89088",
+          "label": "Obtain IIUC MOI and, if the degree is older than two years at application, continued English study/work evidence."
+        },
+        {
+          "id": "cc4380390a70",
+          "label": "Wait for official 2027/28 BDGS call and recheck MSc Cyber Security in its eligible programme list."
+        },
+        {
+          "id": "ee548f48df9d",
+          "label": "Resolve scholarship-level English documentation independently of the university waiver."
+        },
+        {
+          "id": "facfd0901deb",
+          "label": "When reopened, follow both MFA scholarship and UTB postgraduate applications; prepare referees and any requested interview."
+        }
+      ],
+      "warnings": [
+        "University MOI waiver does not establish scholarship eligibility; next call unannounced and university portal closed.",
+        "No projected December 2026 opening or February 2027 deadline.",
+        "UTB's 5 December 2027 text concerns microcredentials, not postgraduate degree admissions.",
+        "Programme page'sJuly 2023 start-date field is stale and does not establish a 2027 intake.",
+        "Brunei MOE 2027/28 General Scholarship is not the MFAforeign-student BDGS.",
+        "IELTS 7 November 2024 cannot meet the ordinary two-year-at-programme-start rule."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://apply.utb.edu.bn/",
+        "english": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx",
+        "funding": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx"
+      },
+      "sources": [
+        {
+          "label": "UTB Cyber Security programme and MOI policy",
+          "url": "https://www.utb.edu.bn/academics/school-of-computing-and-informatics/postgraduate-programmes/computer-network-and-security-cns/master-of-science-in-cyber-security-full-time/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Funding / scholarship",
+          "url": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.mfa.gov.bn/bangladesh-dhaka/SitePages/consularservices.aspx",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "BDGS official page — closed 2026/27",
+          "url": "https://www.mfa.gov.bn/pages/online-bdgs.aspx",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UTB master's English validity rules",
+          "url": "https://www.utb.edu.bn/research/the-graduate-studies-research-gsr-office/graduate-studies/master-degree/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UTB application portal — postgraduate closed",
+          "url": "https://apply.utb.edu.bn/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "cybersure",
+      "name": "CYBERSURE Erasmus Mundus",
+      "country": "Norway",
+      "countryDetail": "Norway (first year); second year at an assigned partner",
+      "university": "Norwegian University of Science and Technology (NTNU), Trondheim then Gjøvik; second-year consortium partner",
+      "priority": 4,
+      "rank": 22,
+      "readiness": "retake",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Excellent security fit and local Dhaka permit submission, but the current IELTS is nine days before the accepted cutoff.",
+      "field": "Cybersecurity and assurance",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027",
+      "nextAction": "Only pursue if willing to obtain a new qualifying test and deliver results by 18 January.",
+      "funding": {
+        "tuition": "Full tuition under the Erasmus Mundus scholarship; exact participation-fee value not verified",
+        "amount": 16800,
+        "currency": "EUR",
+        "period": "Per year; EUR 1,400/month equivalent (calculated)",
+        "other": "Grant contributes to travel, visa, installation and subsistence; disability support may be available.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "",
+        "kind": "unknown",
+        "note": "Current application fee unverified."
+      },
+      "english": {
+        "route": "Fresh accepted English test required for this profile",
+        "policyQuote": "",
+        "assessment": "IELTS requires 6.5 overall and writing 6.0. For 2027, tests taken on/after 16 November 2024 are accepted. The 7 November 2024 test misses this cutoff by nine days. Bangladesh English-medium degree does not meet the listed geographical exemption."
+      },
+      "requirements": {
+        "academic": "Check current degree prerequisites and institution recognition in the official guide.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "Norway: local Dhaka submission through Denmark",
+        "kind": "Local",
+        "note": "All students start at NTNU in Norway. The Norwegian government explicitly states that the Danish Embassy in Dhaka represents Norway for study residence permits; applications are received by its VFS centre in Dhaka. No routine India submission trip is indicated.",
+        "source": "https://www.norway.no/en/bangladesh/services-info/visitors-visa-res-permit/"
+      },
+      "events": [
+        {
+          "date": "2027-01-04",
+          "title": "Application closes",
+          "time": "23:59 GMT+1 / 04:59 Asia/Dhaka on 5 January",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-01-04T22:59:00Z"
+        },
+        {
+          "date": "2027-01-18",
+          "title": "English results due",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "documents",
+          "at": null
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Admitted students' certified records due",
+          "time": null,
+          "basis": "Current official 2027 call",
+          "kind": "documents",
+          "at": null
+        }
+      ],
+      "timing": "Open 16 November 2026 09:00 GMT+1; application closes 4 January 2027 23:59 GMT+1. English results due 18 January.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "New English test required",
+          "Multiple document and language deadlines",
+          "Specialisation ranking and certified academic records"
+        ]
+      },
+      "steps": [
+        {
+          "id": "50aedaa62483",
+          "label": "Resolve the English-test blocker before investing heavily."
+        },
+        {
+          "id": "53498af09fcf",
+          "label": "Prepare degree/transcript, motivation, CV and two recommendations; rank second-year specialisations."
+        },
+        {
+          "id": "defd6c4ee3f4",
+          "label": "Apply through NTNU Søknadsweb before the application cutoff."
+        },
+        {
+          "id": "6ca009127527",
+          "label": "Upload accepted test results by 18 January; follow separate certified-document instructions after selection."
+        }
+      ],
+      "warnings": [
+        "No IIUC MOI exemption under the published country rule; admission cannot proceed with the current test. Online IELTS Academic and TOEFL Home Edition are accepted in this current call.",
+        "The scholarship page displays EUR 16,800 annually but still labels scholarship counts as 2026 intake; the 2027 award count is not verified.",
+        "Full funding applies only to a full Erasmus Mundus award, not partial awards.",
+        "The applicant's 7 November 2024 IELTS predates the current accepted test cutoff of 16 November 2024.",
+        "Full and partial awards both exist; only a full tuition-plus-living award satisfies the user's funding filter."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.cybersure-master.eu/admission",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Admission / call",
+          "url": "https://www.cybersure-master.eu/admission/how-to-apply",
+          "checkedAt": "2026-11-12"
+        },
+        {
+          "label": "Norway residence-permit submission in Bangladesh",
+          "url": "https://www.norway.no/en/bangladesh/services-info/visitors-visa-res-permit/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "CYBERSURE programme and first-year host",
+          "url": "https://www.cybersure-master.eu/programme",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "CYBERSURE scholarship amounts",
+          "url": "https://www.cybersure-master.eu/scholarships-and-fees",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Current CYBERSURE call, English cutoffs and process",
+          "url": "https://www.cybersure-master.eu/admission",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Current 2027 deadlines",
+          "url": "https://cybersure-master.eu/admission/scholarships",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "ediss",
+      "name": "EDISS Erasmus Mundus",
+      "country": "Finland",
+      "countryDetail": "Finland (first year); Sweden, Italy or Spain (second year)",
+      "university": "Åbo Akademi University, Finland; second year at Mälardalen University, University of L’Aquila or University of the Balearic Islands",
+      "priority": 4,
+      "rank": 23,
+      "readiness": "retake",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Strong software/AI fit, but a fresh English test and an India identification trip are required for the published route.",
+      "field": "Engineering of data-intensive intelligent software systems",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [
+        "AI / ML",
+        "Data science"
+      ],
+      "intake": "2027–2029",
+      "nextAction": "Retake an accepted in-person test if pursuing; use the full-scholarship first round.",
+      "funding": {
+        "tuition": "Full participation-fee waiver: EUR 9,000 per year for two years",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "Monthly for 24 months under the Erasmus Mundus scholarship",
+        "other": "Health and accident insurance; compulsory winter-school travel and accommodation included in participation coverage.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "",
+        "kind": "unknown",
+        "note": "Current application fee unverified."
+      },
+      "english": {
+        "route": "Fresh IELTS Academic or TOEFL required",
+        "policyQuote": "",
+        "assessment": "IELTS 6.5 overall, each band at least 6; results must remain valid/verifiable at least 14 days after application closing. The expired 2024 result fails. Bangladesh MOI does not meet the geographical exemption; online test versions are not accepted."
+      },
+      "requirements": {
+        "academic": "Relevant computing/software engineering/applied mathematics university background; work experience does not replace theoretical prerequisites.",
+        "documents": "Academic records, two academic recommendations, Europass CV and two-minute motivation video (±30 seconds), valid English evidence."
+      },
+      "visa": {
+        "label": "Finland: New Delhi identification trip",
+        "kind": "Travel required",
+        "note": "All students start at Åbo Akademi University in Finland. Finland's Bangladesh country page directs residence-permit applicants to the Finland Application Centre in New Delhi. Apply in Enter Finland, then attend identification/biometrics in New Delhi; separate permission to enter India may be needed. Sweden's short-stay representation does not replace this residence-permit route.",
+        "source": "https://finlandabroad.fi/web/bgd/residence-permits-to-finland"
+      },
+      "events": [
+        {
+          "date": "2027-01-12",
+          "title": "Full-scholarship application closes",
+          "time": "15:00 Europe/Helsinki / 19:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-01-12T13:00:00Z"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Language result must remain valid through this date",
+          "time": null,
+          "basis": "Derived: current rule is at least 14 days after 12 January deadline; not a result-submission extension",
+          "kind": "requirement",
+          "at": null
+        }
+      ],
+      "timing": "EMJM/EDISS scholarship round: 16 November 2026 08:00 to 12 January 2027 15:00 Helsinki time.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Fresh in-person test",
+          "Motivation video and academic recommendations",
+          "Country-specific document verification"
+        ]
+      },
+      "steps": [
+        {
+          "id": "ef80b4e8b2ca",
+          "label": "Obtain a fresh accepted in-person English test."
+        },
+        {
+          "id": "18cd11252894",
+          "label": "Prepare certified degree/transcript scans, academic recommendations and CV."
+        },
+        {
+          "id": "337a2768573b",
+          "label": "Record the required two-minute motivation video and submit via Studyinfo during the first round."
+        },
+        {
+          "id": "2250be2d8206",
+          "label": "Make all required documents arrive by the application deadline; validity after the deadline is not a late-submission concession."
+        }
+      ],
+      "warnings": [
+        "Later February/March round is tuition-waiver-only and does not meet the full living-funding requirement.",
+        "The separate EDISS scholarship pays EUR 800/month in year one and EUR 310/month in year two; it must not be presented as the EUR 1,400 EMJM award.",
+        "Tuition-only awards fail the user's living-cost requirement.",
+        "Travel, visa costs and accommodation are paid from the stipend; they are not separately included in participation coverage.",
+        "Current English-test validity rules exclude the applicant's November 2024 result; Bangladesh MOI is not an accepted degree-country waiver.",
+        "The website has inconsistent dates for the later self-funded round; excluded from the app's funded deadline events.",
+        "Only the full Erasmus Mundus award, not a tuition-only offer, satisfies the funding requirement."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Current requirements, updated 8 November 2026",
+          "url": "https://www.master-ediss.eu/admission-requirements/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Finland residence permits for Bangladesh residents",
+          "url": "https://finlandabroad.fi/web/bgd/residence-permits-to-finland",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "EDISS 2027–2029 scholarship categories and amounts",
+          "url": "https://www.master-ediss.eu/scholarship/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Language validity FAQ",
+          "url": "https://www.master-ediss.eu/faq/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Finland New Delhi appointment instructions",
+          "url": "https://finlandabroad.fi/web/bgd/mission",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Current 7th intake application rounds",
+          "url": "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "codas",
+      "name": "CoDaS Erasmus Mundus",
+      "country": "Multi-country",
+      "countryDetail": "First country assigned at admission: Finland, France, Portugal, Germany or Spain",
+      "university": "Aalto University; Grenoble INP-UGA; Técnico Lisboa; TU Braunschweig; UPC BarcelonaTech",
+      "priority": 4,
+      "rank": 24,
+      "readiness": "retake",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Relevant data/communications study, but the current test fails the date rule and visa logistics depend on the assigned first university.",
+      "field": "Communications engineering and data science",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [
+        "Data science"
+      ],
+      "intake": "Autumn 2027",
+      "nextAction": "Retake a qualifying test if pursuing; prepare course descriptions, motivation and video.",
+      "funding": {
+        "tuition": "Full programme-fee waiver: EUR 8,000 per academic year for two years",
+        "amount": 1400,
+        "currency": "EUR",
+        "period": "Monthly, maximum 24 months under the Erasmus Mundus scholarship",
+        "other": "Programme fee includes health/accident insurance, summer-school and conference participation.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "",
+        "kind": "unknown",
+        "note": "Current application fee unverified."
+      },
+      "english": {
+        "route": "Fresh accepted English test required",
+        "policyQuote": "",
+        "assessment": "IELTS Academic 6.5 overall and writing 6.0. For 2027, test must be on/after 1 December 2024. November 2024 test fails. English-medium degrees from Bangladesh are outside the accepted geographical exemption."
+      },
+      "requirements": {
+        "academic": "Check current degree prerequisites and institution recognition in the official guide.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "CoDaS: first host determines visa route",
+        "kind": "Pathway confirmation",
+        "note": "Both first-year Home University and second-year Host University are assigned during admission and stated in the offer. The applicant cannot assume an Aalto or local-submission start. If assigned Aalto/Finland, Bangladesh residents must attend the Finland Application Centre in New Delhi. Other first-host visa routes were not separately audited in this supplement.",
+        "source": "https://www.unite-codas-master.eu/admission.html"
+      },
+      "events": [
+        {
+          "date": "2026-12-01",
+          "title": "Application opens",
+          "time": "09:00 GMT+2 / 13:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "opening",
+          "at": "2026-12-01T07:00:00Z"
+        },
+        {
+          "date": "2027-01-05",
+          "title": "Application closes",
+          "time": "15:00 GMT+2 / 19:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2027-01-05T13:00:00Z"
+        },
+        {
+          "date": "2027-01-12",
+          "title": "Documents, references, video and English results due",
+          "time": "15:00 GMT+2 / 19:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "documents",
+          "at": "2027-01-12T13:00:00Z"
+        },
+        {
+          "date": "2027-08-13",
+          "title": "Admitted students' certified study records due",
+          "time": "15:00 GMT+3 / 18:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "documents",
+          "at": "2027-08-13T12:00:00Z"
+        }
+      ],
+      "timing": "Opens 1 December 2026 09:00 GMT+2; closes 5 January 2027 15:00 GMT+2. Documents and language results due 12 January 15:00 GMT+2.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Fresh English test required",
+          "Video, references and course-description mapping",
+          "Two-stage submission deadlines"
+        ]
+      },
+      "steps": [
+        {
+          "id": "1cd44b882062",
+          "label": "Obtain valid English evidence meeting the explicit date cutoff."
+        },
+        {
+          "id": "24657190ae82",
+          "label": "Prepare transcript, degree, required course descriptions and a maximum 500-word motivation."
+        },
+        {
+          "id": "8cedf76372e5",
+          "label": "Complete the electronic application by 5 January, then all documents/video/references by 12 January."
+        },
+        {
+          "id": "1aa5e81dc01e",
+          "label": "Arrange official electronic test verification and retain confirmation."
+        }
+      ],
+      "warnings": [
+        "Country-limited English-medium exemption does not cover IIUC. Meet both initial form and later document deadlines.",
+        "The CoDaS scholarship is tuition-only; CoDaS Premium has an intake-dependent smaller stipend and is not equivalent to EMJM.",
+        "Travel, visa/residence charges and personal living expenses are not included in the fee waiver; use the stipend.",
+        "First-year university cannot be changed after assignment under the published rules.",
+        "Current test cutoff is 1 December 2024; the applicant's existing result is too old.",
+        "Any tuition-only offer is insufficient; full scholarship terms should be checked in the offer."
+      ],
+      "verification": "verified",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://www.unite-codas-master.eu/admission.html",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Current 2027 schedule and language rules",
+          "url": "https://www.unite-codas-master.eu/admission.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "CoDaS full scholarship and other awards",
+          "url": "https://www.unite-codas-master.eu/scholarship.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Finland submission route if assigned Aalto",
+          "url": "https://finlandabroad.fi/web/bgd/residence-permits-to-finland",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "kaist",
+      "name": "KAIST KGPS",
+      "country": "South Korea",
+      "countryDetail": "South Korea",
+      "university": "KAIST",
+      "priority": 4,
+      "rank": 25,
+      "readiness": "retake",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Selective fully funded KGPS and local visa service; Bangladesh MOI is outside the English waiver list.",
+      "field": "Relevant graduate computing or engineering programme, to be selected",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [],
+      "intake": "2027, subject to the official call",
+      "nextAction": "Arrange a fresh accepted test and prepare the graduate application; select KAIST scholarship funding.",
+      "funding": {
+        "tuition": "Full tuition for KGPS recipients",
+        "amount": 1000000,
+        "currency": "KRW",
+        "period": "Monthly for four regular semesters under selective KGPS",
+        "other": "KGPS consideration is automatic for eligible master's / integrated applicants choosing KAIST scholarship; award is selective.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "KRW",
+        "kind": "unknown",
+        "note": "Current application fee not verified."
+      },
+      "english": {
+        "route": "Fresh valid English test required",
+        "policyQuote": "",
+        "assessment": "IELTS Academic 6.5 must be valid at deadline. Fall 2027 English-medium waiver country list still excludes Bangladesh."
+      },
+      "requirements": {
+        "academic": "Check current degree prerequisites and institution recognition in the official guide.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "South Korea: local Dhaka student-visa route",
+        "kind": "Local + condition",
+        "note": "South Korea has an embassy in Dhaka. The current Korea visa-centre provider lists the D-2/D-4 study category and a Dhaka submission centre; the embassy makes decisions. Follow the current D-2 checklist and the separate VIC checklist if KAIST issues Visa Issuance Confirmation. This is a student route, not short-stay representation.",
+        "source": "https://www.visaforkorea-bd.com/visa-type.html"
+      },
+      "events": [
+        {
+          "date": "2027-01-07",
+          "title": "KAIST Fall 2027 applications open",
+          "time": null,
+          "basis": "Official 2027 timeline",
+          "kind": "opening",
+          "at": null
+        },
+        {
+          "date": "2027-02-05",
+          "title": "KAIST Fall 2027 application deadline",
+          "time": null,
+          "basis": "Official 2027 timeline",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "Official Fall 2027 application window 7 January–5 February 2027; not open yet.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "New test needed",
+          "Highly competitive selective KGPS award"
+        ]
+      },
+      "steps": [
+        {
+          "id": "8207fede5863",
+          "label": "Obtain a fresh accepted English result; IIUC MOI alone does not satisfy the Fall 2027 waiver policy."
+        },
+        {
+          "id": "40905c650c17",
+          "label": "Choose the relevant graduate programme and check the intake-specific application guide when available."
+        },
+        {
+          "id": "16b5254e9a39",
+          "label": "Apply during 7 January–5 February and choose KAIST scholarship as financial resource."
+        },
+        {
+          "id": "d15d03580c9f",
+          "label": "Complete the portal's document, recommendation and payment requirements; KGPS consideration needs no separate application."
+        },
+        {
+          "id": "aa13890f880f",
+          "label": "Confirm the scholarship amount in the offer before treating funding as secured."
+        }
+      ],
+      "warnings": [
+        "KGPS is selective, not guaranteed to every admitted or KAIST-funded master's student.",
+        "KGPS is not guaranteed with every KAIST admission or ordinary KAIST scholarship.",
+        "Fresh English evidence is needed for admission; Bangladesh is outside KAIST's published degree-country waiver.",
+        "The embassy general student checklist states an approved TOEFL/IELTS certificate within two years. VIC-specific requirements could differ; that checklist could not be fetched. Do not assume old IELTS or MOI satisfies the visa requirement.",
+        "Current provider identifies a local Dhaka service, while an older embassy checklist describes direct in-person embassy submission; follow the appointment instructions applicable when applying.",
+        "IELTS One Skill Retake is not accepted.",
+        "GKS 2027 announcement is officially expected in February, but no exact application deadline is published on this timeline."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines/",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Fall 2027 English waiver eligibility",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Korea D-2/D-4 study visa service in Bangladesh",
+          "url": "https://www.visaforkorea-bd.com/visa-type.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "KGPS funding and automatic consideration",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Korea visa-centre Dhaka listing",
+          "url": "https://www.visaforkorea-bd.com/attend-centre.html",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Embassy general student checklist; linked by current provider",
+          "url": "https://bd.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=2&page=2",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Embassy VIC-specific checklist; current provider link, content blocked",
+          "url": "https://bd.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=17&page=1",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "KAIST 2027 admission and GKS timetable",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines/",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "beihang",
+      "name": "Beihang CSC",
+      "country": "China",
+      "countryDetail": "China",
+      "university": "Beihang University",
+      "priority": 4,
+      "rank": 26,
+      "readiness": "retake",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Good computing fit and local visa route; use a fresh test or an explicitly approved exception before applying.",
+      "field": "English Computer Science and Technology, Software Engineering or Cyberspace Security",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "intake": "2027, subject to the official call",
+      "nextAction": "Arrange a valid test and supervisor-signed study plan before the remaining batch deadlines.",
+      "funding": {
+        "tuition": "Full tuition under the 2027 Chinese Government Scholarship",
+        "amount": null,
+        "currency": "CNY",
+        "period": "Stipend included; exact current amount not stated in the audited 2027 Beihang call",
+        "other": "University dormitory or accommodation subsidy and comprehensive medical insurance; international travel excluded.",
+        "historical": false
+      },
+      "fee": {
+        "amount": 400,
+        "currency": "CNY",
+        "kind": "paid",
+        "note": "Current 2027 master's guide: CNY 400."
+      },
+      "english": {
+        "route": "Fresh valid English test required unless explicit exception approved",
+        "policyQuote": "",
+        "assessment": "IELTS Academic 6.0 / TOEFL 90 / Duolingo 105 within two years. No published MOI alternative found."
+      },
+      "requirements": {
+        "academic": "Check current degree prerequisites and institution recognition in the official guide.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "China: local Dhaka X1 visa centre",
+        "kind": "Local",
+        "note": "Use the Chinese long-stay study X1 route through the Dhaka Chinese Visa Application Service Centre, followed by residence formalities in China. This submission route was verified in the shared visa research and rechecked by the parent researcher; no routine third-country submission trip is indicated.",
+        "source": "https://www.visaforchina.cn/DAC4_EN/"
+      },
+      "events": [
+        {
+          "date": "2026-11-25",
+          "title": "Beihang first batch — closed",
+          "time": null,
+          "basis": "Official 2027 CSC call",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Beihang second batch deadline",
+          "time": null,
+          "basis": "Official 2027 CSC call",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-01-22",
+          "title": "Beihang final batch deadline",
+          "time": null,
+          "basis": "Official 2027 CSC call",
+          "kind": "application",
+          "at": null
+        }
+      ],
+      "timing": "First batch 25 November 2026 has CLOSED. Next batch 28 December 2026; final batch 22 January 2027.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "New English test needed",
+          "Supervisor-signed study plan",
+          "Two systems and batch selection"
+        ]
+      },
+      "steps": [
+        {
+          "id": "adc313e00221",
+          "label": "Obtain an accepted test within its validity period; do not rely on IIUC MOI without written approval."
+        },
+        {
+          "id": "bb4fd7b5a78c",
+          "label": "Select an English programme, seek supervisor acceptance and obtain the required study-plan signature."
+        },
+        {
+          "id": "717013aee419",
+          "label": "Prepare two references, academic documents, CV, medical/police records and integrity statement."
+        },
+        {
+          "id": "e12495c46e1a",
+          "label": "Complete CSC TypeB, agency10006, and Beihang's application at https://admission.buaa.edu.cn/."
+        },
+        {
+          "id": "fceccc666ad5",
+          "label": "Upload CNY 400 payment evidence and submit for a remaining scholarship batch."
+        }
+      ],
+      "warnings": [
+        "Applicant's 7 November 2024 IELTS is too old. General May 30 admission deadline does not extend CSC deadlines.",
+        "Do not substitute a generic CSC monthly amount for Beihang's unpublished current figure.",
+        "The first scholarship batch closed on 25 November 2026; remaining deadlines are 28 December 2026 and 22 January 2027.",
+        "Current English evidence must be within two years; no published MOI alternative was verified.",
+        "China visa citations are inherited from the shared visa research, with their original source-check dates retained.",
+        "GRE is recommended if available, not mandatory.",
+        "General admission lists supervisor acceptance among required documents; obtain it rather than assuming it can be omitted."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Beihang 2027 CSC batches and English test validity",
+          "url": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official visa / first-host guidance",
+          "url": "https://www.visaforchina.cn/DAC4_EN/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Beihang 2027 master's programmes and fee",
+          "url": "https://is.buaa.edu.cn/en/info/1029/3071.htm",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Chinese Embassy Bangladesh visa instructions; shared visa evidence",
+          "url": "https://bd.china-embassy.gov.cn/eng/sghd/202509/t20250912_11707745.htm",
+          "checkedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "kaust",
+      "name": "KAUST MS fellowship",
+      "country": "Saudi Arabia",
+      "countryDetail": "Saudi Arabia",
+      "university": "King Abdullah University of Science and Technology (KAUST)",
+      "priority": 4,
+      "rank": 27,
+      "readiness": "retake",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Strong research funding, but a fresh, higher English score is required; Bangladesh-specific student visa workflow remains unverified.",
+      "field": "MS Computer Science / Electrical and Computer Engineering, subject to programme selection",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [],
+      "intake": "2027, subject to the official call",
+      "nextAction": "Target at least 7.0 overall and 6.5 in every band on a new test.",
+      "funding": {
+        "tuition": "Full tuition and bench fees, valued up to USD 35,000 per year",
+        "amount": 20000,
+        "currency": "USD",
+        "period": "Annual master's stipend, paid monthly",
+        "other": "Base accommodation, health insurance for students and eligible on-campus dependents, visa/relocation travel support for initial arrival and return after graduation; housing upgrades cost extra.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "",
+        "kind": "unknown",
+        "note": "Current application fee unverified."
+      },
+      "english": {
+        "route": "Higher scores and a recent test needed",
+        "policyQuote": "",
+        "assessment": "Current MS IELTS requirement: 7.0 overall and all bands at least 6.5, within two years. MOI is not accepted. Reading 6.0 is below minimum."
+      },
+      "requirements": {
+        "academic": "Check current degree prerequisites and institution recognition in the official guide.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "Saudi Arabia: Dhaka embassy; student process needs confirmation",
+        "kind": "Sponsor confirmation",
+        "note": "Saudi Arabia has a resident embassy in Dhaka. KAUST says international students obtain a student / Educational Government visa through a local visa agent and the Saudi Embassy, followed by KAUST-sponsored iqama. The current Bangladesh-specific agency or submission channel was not verified; KAUST's recommended-agency link redirected to a general study page. Do not claim a fully verified local student-visa workflow solely from embassy presence.",
+        "source": "https://admissions.kaust.edu.sa/onboarding"
+      },
+      "events": [
+        {
+          "date": "2027-01-03",
+          "title": "Round 2 application deadline",
+          "basis": "Fall 2027 MS",
+          "kind": "application",
+          "at": null
+        },
+        {
+          "date": "2027-01-10",
+          "title": "References expected by",
+          "basis": "Seven days after application deadline",
+          "kind": "documents",
+          "at": null
+        }
+      ],
+      "timing": "Current fall 2027 application round. Older 6.5 requirement is superseded.",
+      "effort": {
+        "level": "Moderate",
+        "reasons": [
+          "Higher recent English score required",
+          "Competitive research admission"
+        ]
+      },
+      "steps": [
+        {
+          "id": "45d54129ee72",
+          "label": "Plan a fresh accepted English test meeting 7.0 overall and 6.5 in every IELTS band."
+        },
+        {
+          "id": "56000d7adae1",
+          "label": "Prepare application documents and references."
+        },
+        {
+          "id": "b92a36ff11d8",
+          "label": "Apply by the current round deadline; English can follow if admitted, but qualifying evidence is required before enrolment."
+        }
+      ],
+      "warnings": [
+        "USD 20,000 is the master's amount; USD 25,000–30,000 refers to PhD students.",
+        "Some externally sponsored students may not qualify for the KAUST fellowship.",
+        "Current MS English requirement is IELTS 7.0 overall and at least 6.5 in each band, with a recent valid result; this applicant needs higher and newer scores.",
+        "Bangladesh-specific student visa submission details remain unverified.",
+        "Remains outside the current-score shortlist. A pending test does not remove the enrolment requirement."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Current MS English requirements",
+          "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "KAUST student visa and onboarding procedure",
+          "url": "https://admissions.kaust.edu.sa/onboarding",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "KAUST current fellowship benefits",
+          "url": "https://admissions.kaust.edu.sa/fees-funding",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Saudi Embassy in Dhaka, official contact page",
+          "url": "https://bd.saudiembassy.sa/en/Pages/default.aspx",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "KAUST programmes",
+          "url": "https://www.kaust.edu.sa/en/study",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Fall 2027 timeline",
+          "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "commonwealth",
+      "name": "Commonwealth Shared Scholarships",
+      "country": "United Kingdom",
+      "countryDetail": "United Kingdom",
+      "university": "Approved 2027 Shared Scholarship course and participating university, still to be selected",
+      "priority": 4,
+      "rank": 28,
+      "readiness": "check",
+      "hold": true,
+      "newCandidate": false,
+      "priorityReason": "Current full scholarship with local UK visa services, but no course has yet been cleared for this applicant’s English evidence.",
+      "field": "Eligible course required; no specific university/course English clearance established",
+      "fit": "A conditional option to revisit after resolving the stated barrier.",
+      "tags": [],
+      "intake": "September/October 2027",
+      "nextAction": "Choose an approved 2027 course and complete both its university application and CSC Central scholarship application.",
+      "funding": {
+        "tuition": "Full approved tuition fees under the Shared Scholarship",
+        "amount": 1712,
+        "currency": "GBP",
+        "period": "Monthly outside London; GBP 2,000/month in the London metropolitan area, at current published rates",
+        "other": "Approved return airfare; applicable thesis and study-travel support. Course-specific award conditions apply.",
+        "historical": false
+      },
+      "fee": {
+        "amount": null,
+        "currency": "",
+        "kind": "unknown",
+        "note": "Current application fee unverified."
+      },
+      "english": {
+        "route": "University-specific English admission; no scheme-wide MOI acceptance",
+        "policyQuote": "",
+        "assessment": "The scheme is current, but it does not establish acceptance of IIUC MOI or November 2024 IELTS by a particular university."
+      },
+      "requirements": {
+        "academic": "Check current degree prerequisites and institution recognition in the official guide.",
+        "documents": "Follow the current call and the steps below; the complete document list has not been independently transcribed."
+      },
+      "visa": {
+        "label": "United Kingdom: local Dhaka or Sylhet application point",
+        "kind": "Local",
+        "note": "Apply for the UK Student visa online after securing the required CAS and scholarship evidence. UKVI lists Bangladesh application points in Dhaka and Sylhet, including the Study route, with remote decision-making. The processing office's overseas location does not require travelling there. Follow the selected local VAC's appointment/biometric instructions.",
+        "source": "https://www.gov.uk/government/publications/list-of-ukvi-international-application-points-and-decision-making-centres/list-of-ukvi-international-application-points-and-decision-making-centres-accessible-version"
+      },
+      "events": [
+        {
+          "date": "2026-12-08",
+          "title": "CSC Shared scholarship deadline",
+          "time": "16:00 GMT / 22:00 Asia/Dhaka",
+          "basis": "Current official 2027 call",
+          "kind": "application",
+          "at": "2026-12-08T16:00:00Z"
+        }
+      ],
+      "timing": "Current 2027/28 call open; closes 16:00 GMT on 8 December 2026.",
+      "effort": {
+        "level": "Higher",
+        "reasons": [
+          "Urgent two-application process",
+          "Course-specific English/CAS evidence unresolved",
+          "Development-impact application and references"
+        ]
+      },
+      "steps": [
+        {
+          "id": "33fbf4cee23f",
+          "label": "Select a course from the current CSC eligible-course list."
+        },
+        {
+          "id": "4dac993a84d7",
+          "label": "Resolve that course's English/CAS requirements and apply to the university separately."
+        },
+        {
+          "id": "108af3b8ea2c",
+          "label": "Prepare CSC development-impact responses, academic records and references; submit via CSC Central by 8 December."
+        },
+        {
+          "id": "fbb36e19aef4",
+          "label": "Check university-specific deadlines; a CSC submission alone does not secure admission."
+        }
+      ],
+      "warnings": [
+        "Previously audited Bournemouth, Brunel, Sheffield Hallam and Cranfield pairings remain unresolved or fail the no-retake condition; they have not been newly cleared. Do not present the scheme itself as a verified eligible course.",
+        "The scholarship does not create a blanket university English or CAS exemption.",
+        "A specific eligible course and written acceptance of current English evidence remain unresolved.",
+        "Published stipend rates can change before commencement.",
+        "Newly noticed Exeter MSc Security and Data Science is on its official 2027 Shared call, but no applicant-specific English eligibility has been established; do not count it as a cleared new route.",
+        "Prior four university English audits were not all repeated in this refresh."
+      ],
+      "verification": "partial",
+      "lastChecked": "2026-11-27",
+      "links": {
+        "admission": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+        "english": "",
+        "funding": ""
+      },
+      "sources": [
+        {
+          "label": "Current 2027/28 CSC call",
+          "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UKVI Bangladesh submission points and Study processing",
+          "url": "https://www.gov.uk/government/publications/list-of-ukvi-international-application-points-and-decision-making-centres/list-of-ukvi-international-application-points-and-decision-making-centres-accessible-version",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UK Student visa",
+          "url": "https://www.gov.uk/student-visa",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "UK visa-centre service in Bangladesh",
+          "url": "https://visa.vfsglobal.com/bgd/en/gbr/attend-centre",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Official 2027 eligible courses",
+          "url": "https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-eligible-courses/",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "2027 CSC template application",
+          "url": "https://cscuk.fcdo.gov.uk/wp-content/uploads/2021/11/Shared-Scholarships-template-application-form-2027.pdf",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Exeter 2027 official call includes Security and Data Science; English must be met for nomination",
+          "url": "https://www.exeter.ac.uk/study/funding/award/?id=5909",
+          "checkedAt": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}
